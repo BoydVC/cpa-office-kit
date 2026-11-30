@@ -1,0 +1,14 @@
+{
+  "kind": "showcase",
+  "reset_at": "2026-11-28 16:15:45",
+  "reset_seconds": 1.22,
+  "walkin": "c5",
+  "walkin_statement_end": {
+    "chk": 6531334,
+    "bcard": 113927
+  },
+  "pile_count": 8,
+  "steps": [],
+  "checked": [],
+  "not_boyd_signed": true
+}

@@ -1,0 +1,5 @@
+#!/usr/bin/env bash
+# Bank Rec Desk launcher: ./br help
+cd "$(dirname "$0")"
+if [ "$1" = "test" ]; then shift; exec python3 -m pytest -q tests "$@"; fi
+exec python3 -m bankrec "$@"

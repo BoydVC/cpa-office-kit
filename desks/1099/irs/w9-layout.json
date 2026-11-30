@@ -1,0 +1,1033 @@
+{
+ "page": [
+  611.976,
+  791.968
+ ],
+ "rects": {
+  "name": [
+   58.6,
+   659.967,
+   576.0,
+   673.967
+  ],
+  "business": [
+   58.6,
+   635.966,
+   576.0,
+   649.967
+  ],
+  "llc_code": [
+   417.6,
+   588.97,
+   446.4,
+   599.969
+  ],
+  "other_text": [
+   162.4,
+   551.97,
+   446.4,
+   563.969
+  ],
+  "exempt_code": [
+   543.6,
+   587.97,
+   576.0,
+   599.969
+  ],
+  "fatca_code": [
+   500.6,
+   551.97,
+   576.0,
+   563.969
+  ],
+  "address": [
+   58.6,
+   491.966,
+   388.05,
+   505.967
+  ],
+  "citystatezip": [
+   58.6,
+   467.968,
+   388.05,
+   481.969
+  ],
+  "requester": [
+   389.8,
+   467.968,
+   576.0,
+   505.967
+  ],
+  "account": [
+   58.6,
+   443.967,
+   576.0,
+   457.968
+  ],
+  "ssn1": [
+   417.6,
+   395.968,
+   460.8,
+   419.969
+  ],
+  "ssn2": [
+   475.2,
+   395.968,
+   504.0,
+   419.969
+  ],
+  "ssn3": [
+   518.4,
+   395.968,
+   576.0,
+   419.969
+  ],
+  "ein1": [
+   417.6,
+   347.966,
+   446.4,
+   371.967
+  ],
+  "ein2": [
+   460.8,
+   347.966,
+   561.6,
+   371.967
+  ]
+ },
+ "boxes": {
+  "individual": [
+   73.0,
+   603.719,
+   81.0,
+   611.719
+  ],
+  "c_corp": [
+   180.0,
+   603.719,
+   188.0,
+   611.719
+  ],
+  "s_corp": [
+   252.0,
+   603.719,
+   260.0,
+   611.719
+  ],
+  "partnership": [
+   324.0,
+   603.719,
+   332.0,
+   611.719
+  ],
+  "trust": [
+   388.8,
+   603.719,
+   396.8,
+   611.719
+  ],
+  "llc": [
+   72.999,
+   590.47,
+   80.999,
+   598.47
+  ],
+  "other": [
+   72.999,
+   553.97,
+   80.999,
+   561.97
+  ],
+  "foreign": [
+   440.6,
+   520.971,
+   448.6,
+   528.971
+  ]
+ },
+ "labels": [
+  {
+   "text": "W-9",
+   "box": [
+    55.08,
+    737.968,
+    96.84,
+    757.048
+   ]
+  },
+  {
+   "text": "Request for Taxpayer",
+   "box": [
+    239.39999999999998,
+    741.208,
+    373.68,
+    753.808
+   ]
+  },
+  {
+   "text": "Form",
+   "box": [
+    35.28,
+    737.608,
+    52.919999999999995,
+    745.168
+   ]
+  },
+  {
+   "text": "Give form to the",
+   "box": [
+    496.08,
+    738.328,
+    566.28,
+    747.328
+   ]
+  },
+  {
+   "text": "(Rev. March 2024)",
+   "box": [
+    35.64,
+    727.8879999999999,
+    93.96,
+    736.168
+   ]
+  },
+  {
+   "text": "Identification Number and Certification",
+   "box": [
+    183.95999999999998,
+    727.8879999999999,
+    427.68,
+    738.328
+   ]
+  },
+  {
+   "text": "requester. Do not",
+   "box": [
+    496.08,
+    727.528,
+    573.12,
+    735.808
+   ]
+  },
+  {
+   "text": "Department of the Treasury",
+   "box": [
+    35.28,
+    717.088,
+    120.24,
+    726.808
+   ]
+  },
+  {
+   "text": "send to the IRS.",
+   "box": [
+    495.0,
+    716.0079999999999,
+    565.1999999999999,
+    726.448
+   ]
+  },
+  {
+   "text": "Internal Revenue Service",
+   "box": [
+    35.28,
+    709.528,
+    111.96,
+    717.448
+   ]
+  },
+  {
+   "text": "Go to www.irs.gov/Formw9 for instructions and the latest information.",
+   "box": [
+    171.72,
+    712.4079999999999,
+    439.91999999999996,
+    720.688
+   ]
+  },
+  {
+   "text": "Before you begin. For guidance related to the purpose of Form W-9, see Purpose of Form, below.",
+   "box": [
+    34.92,
+    696.928,
+    389.15999999999997,
+    707.0079999999999
+   ]
+  },
+  {
+   "text": " Name of entity/individual. An entry is required. (For a sole proprietor or disregarded entity, enter the owner's name on line 1, and enter the business/disregarded",
+   "box": [
+    70.56,
+    686.1279999999999,
+    573.84,
+    694.4079999999999
+   ]
+  },
+  {
+   "text": "entity's name on line 2.)",
+   "box": [
+    73.08,
+    677.1279999999999,
+    148.68,
+    685.4079999999999
+   ]
+  },
+  {
+   "text": "Business name/disregarded entity name, if different from above.",
+   "box": [
+    71.64,
+    650.1279999999999,
+    274.32,
+    658.768
+   ]
+  },
+  {
+   "text": "3a Check the appropriate box for federal tax classification of the entity/individual whose name is entered on line 1. Check",
+   "box": [
+    59.76,
+    625.6479999999999,
+    443.88,
+    635.3679999999999
+   ]
+  },
+  {
+   "text": "4 Exemptions (codes apply only to",
+   "box": [
+    456.84,
+    625.288,
+    567.72,
+    633.928
+   ]
+  },
+  {
+   "text": "only one of the following seven boxes.",
+   "box": [
+    72.36,
+    617.008,
+    195.48,
+    626.728
+   ]
+  },
+  {
+   "text": "certain entities, not individuals;",
+   "box": [
+    465.12,
+    617.3679999999999,
+    562.68,
+    624.568
+   ]
+  },
+  {
+   "text": "see instructions on page 3):",
+   "box": [
+    464.4,
+    608.3679999999999,
+    552.96,
+    617.008
+   ]
+  },
+  {
+   "text": "Individual/sole proprietor",
+   "box": [
+    85.32,
+    603.328,
+    166.32,
+    611.608
+   ]
+  },
+  {
+   "text": "C corporation",
+   "box": [
+    177.84,
+    603.328,
+    237.95999999999998,
+    611.608
+   ]
+  },
+  {
+   "text": "Partnership",
+   "box": [
+    332.28,
+    602.968,
+    374.76,
+    612.328
+   ]
+  },
+  {
+   "text": "IS corporation",
+   "box": [
+    257.76,
+    602.968,
+    309.24,
+    611.2479999999999
+   ]
+  },
+  {
+   "text": "Trust/estate",
+   "box": [
+    399.96,
+    603.328,
+    441.0,
+    611.608
+   ]
+  },
+  {
+   "text": " LLC. Enter the tax classification (C = C corporation, S = S corporation, P = Partnership)",
+   "box": [
+    73.8,
+    589.6479999999999,
+    359.64,
+    598.6479999999999
+   ]
+  },
+  {
+   "text": "Print or type.",
+   "box": [
+    35.28,
+    543.208,
+    45.72,
+    596.4879999999999
+   ]
+  },
+  {
+   "text": "Exempt payee code (if any)",
+   "box": [
+    456.84,
+    590.008,
+    540.72,
+    599.008
+   ]
+  },
+  {
+   "text": "ExemptionfromForeignAccountTax",
+   "box": [
+    457.91999999999996,
+    573.088,
+    574.92,
+    580.288
+   ]
+  },
+  {
+   "text": "box for the tax classification of its owner.",
+   "box": [
+    85.67999999999999,
+    564.088,
+    214.2,
+    572.728
+   ]
+  },
+  {
+   "text": "Compliance Act (FATCA) reporting",
+   "box": [
+    456.84,
+    563.008,
+    566.64,
+    573.088
+   ]
+  },
+  {
+   "text": "code (if any)",
+   "box": [
+    456.84,
+    554.008,
+    497.88,
+    565.168
+   ]
+  },
+  {
+   "text": "Other (see instructions)",
+   "box": [
+    84.96,
+    552.208,
+    159.48,
+    561.568
+   ]
+  },
+  {
+   "text": "3b If on line 3a you checked \"Partnership\" or \u201c\"Trust/estate,\" or checked \u201cLLC\" and entered \"p\" as its tax classification,",
+   "box": [
+    60.839999999999996,
+    537.088,
+    434.52,
+    545.008
+   ]
+  },
+  {
+   "text": "(Applies to accounts maintained",
+   "box": [
+    464.4,
+    532.4079999999999,
+    565.92,
+    541.4079999999999
+   ]
+  },
+  {
+   "text": "and you are providing this form to a partnership, trust, or estate in which you have an ownership interest, check",
+   "box": [
+    73.08,
+    528.448,
+    435.24,
+    536.728
+   ]
+  },
+  {
+   "text": "outside the United States.)",
+   "box": [
+    472.32,
+    524.1279999999999,
+    556.92,
+    532.768
+   ]
+  },
+  {
+   "text": "this box if you have any foreign partners, owners, or beneficiaries. See instructions .",
+   "box": [
+    72.72,
+    519.808,
+    341.28,
+    528.808
+   ]
+  },
+  {
+   "text": "Address (number, street, and apt. or suite no.). See instructions.",
+   "box": [
+    70.92,
+    506.128,
+    273.59999999999997,
+    514.768
+   ]
+  },
+  {
+   "text": "Requester's name and address (optional)",
+   "box": [
+    392.4,
+    506.488,
+    521.28,
+    514.4079999999999
+   ]
+  },
+  {
+   "text": "City, state, and ZIP code",
+   "box": [
+    72.36,
+    482.008,
+    151.56,
+    490.28799999999995
+   ]
+  },
+  {
+   "text": "List account number(s) here (optional)",
+   "box": [
+    70.2,
+    457.52799999999996,
+    191.51999999999998,
+    466.52799999999996
+   ]
+  },
+  {
+   "text": "Part I",
+   "box": [
+    36.36,
+    431.96799999999996,
+    73.08,
+    444.568
+   ]
+  },
+  {
+   "text": "Taxpayer Identification Number (TIN)",
+   "box": [
+    84.96,
+    433.048,
+    261.36,
+    442.40799999999996
+   ]
+  },
+  {
+   "text": "Enter your TIN in the appropriate box. The TIN provided must match the name given on line 1 to avoid",
+   "box": [
+    34.92,
+    418.64799999999997,
+    400.68,
+    428.72799999999995
+   ]
+  },
+  {
+   "text": "Social security number",
+   "box": [
+    421.2,
+    423.688,
+    498.24,
+    430.888
+   ]
+  },
+  {
+   "text": "backup withholding. For individuals, this is generally your social security number (ssN). However, for a",
+   "box": [
+    35.64,
+    409.64799999999997,
+    402.47999999999996,
+    417.928
+   ]
+  },
+  {
+   "text": "resident alien, sole proprietor, or disregarded entity, see the instructions for Part I, later. For other",
+   "box": [
+    34.56,
+    399.20799999999997,
+    384.47999999999996,
+    408.928
+   ]
+  },
+  {
+   "text": "entities, it is your employer identification number (EiN). If you do not have a number, see How to get a",
+   "box": [
+    35.64,
+    389.84799999999996,
+    398.88,
+    398.128
+   ]
+  },
+  {
+   "text": "or",
+   "box": [
+    417.24,
+    385.52799999999996,
+    428.76,
+    394.16799999999995
+   ]
+  },
+  {
+   "text": "TIN, later.",
+   "box": [
+    34.56,
+    379.40799999999996,
+    72.0,
+    389.84799999999996
+   ]
+  },
+  {
+   "text": "Employer identification number",
+   "box": [
+    420.84,
+    375.448,
+    526.3199999999999,
+    382.64799999999997
+   ]
+  },
+  {
+   "text": "Note: If the account is in more than one name, see the instructions for line 1. See also What Name and",
+   "box": [
+    34.56,
+    363.928,
+    403.56,
+    373.64799999999997
+   ]
+  },
+  {
+   "text": "Number To Give the Requester for guidelines on whose number to enter.",
+   "box": [
+    34.92,
+    354.568,
+    296.28,
+    363.568
+   ]
+  },
+  {
+   "text": "Part II",
+   "box": [
+    35.28,
+    336.928,
+    73.08,
+    347.72799999999995
+   ]
+  },
+  {
+   "text": "Certification",
+   "box": [
+    85.32,
+    337.64799999999997,
+    146.16,
+    346.64799999999997
+   ]
+  },
+  {
+   "text": "Under penalties of perjury, I certify that:",
+   "box": [
+    34.92,
+    323.96799999999996,
+    177.84,
+    334.048
+   ]
+  },
+  {
+   "text": "1. The number shown on this form is my correct taxpayer identification number (or I am waiting for a number to be issued to me); and",
+   "box": [
+    35.28,
+    312.448,
+    512.28,
+    321.808
+   ]
+  },
+  {
+   "text": "2. I am not subject to backup withholding because (a) I am exempt from backup withholding, or (b) I have not been notified by the Internal Revenue",
+   "box": [
+    34.92,
+    301.64799999999997,
+    561.24,
+    311.368
+   ]
+  },
+  {
+   "text": "Service (IRS) that I am subject to backup withholding as a result of a failure to report all interest or dividends, or (c) the IRS has notified me that I am",
+   "box": [
+    44.28,
+    291.568,
+    573.48,
+    300.928
+   ]
+  },
+  {
+   "text": "no longer subject to backup withholding; and",
+   "box": [
+    44.28,
+    282.20799999999997,
+    207.72,
+    290.488
+   ]
+  },
+  {
+   "text": "3. I am a U.S. citizen or other U.S. person (defined below); and",
+   "box": [
+    35.28,
+    269.96799999999996,
+    260.64,
+    279.328
+   ]
+  },
+  {
+   "text": "4. The FATCA code(s) entered on this form (if any) indicating that I am exempt from FATCA reporting is correct.",
+   "box": [
+    34.92,
+    258.08799999999997,
+    432.35999999999996,
+    267.808
+   ]
+  },
+  {
+   "text": "Certification instructions. You must cross out item 2 above if you have been notified by the IRs that you are currently subject to backup withholding",
+   "box": [
+    35.64,
+    245.84799999999996,
+    549.0,
+    254.48799999999994
+   ]
+  },
+  {
+   "text": "because you have failed to report all interest and dividends on your tax return. For real estate transactions, item 2 does not apply. For mortgage interest paid,",
+   "box": [
+    35.28,
+    235.76800000000003,
+    575.28,
+    245.12799999999993
+   ]
+  },
+  {
+   "text": "acquisition or abandonment of secured property, cancellation of debt, contributions to an individual retirement arrangement (IRA), and, generally, payments",
+   "box": [
+    34.92,
+    226.048,
+    569.16,
+    235.76800000000003
+   ]
+  },
+  {
+   "text": "other than interest and dividends, you are not required to sign the certification, but you must provide your correct TiN. See the instructions for Part Il, later.",
+   "box": [
+    35.64,
+    217.048,
+    565.92,
+    225.32799999999997
+   ]
+  },
+  {
+   "text": "Sign",
+   "box": [
+    34.56,
+    203.00800000000004,
+    59.4,
+    215.24799999999993
+   ]
+  },
+  {
+   "text": "Signature of",
+   "box": [
+    74.88,
+    202.64800000000002,
+    118.44,
+    211.288
+   ]
+  },
+  {
+   "text": "Here",
+   "box": [
+    34.56,
+    193.64800000000002,
+    60.12,
+    204.08799999999997
+   ]
+  },
+  {
+   "text": "U.S. person",
+   "box": [
+    74.52,
+    194.00800000000004,
+    116.28,
+    202.64800000000002
+   ]
+  },
+  {
+   "text": "Date",
+   "box": [
+    383.76,
+    193.64800000000002,
+    403.2,
+    203.72799999999995
+   ]
+  },
+  {
+   "text": "General Instructions",
+   "box": [
+    36.36,
+    170.96799999999996,
+    171.0,
+    182.48799999999994
+   ]
+  },
+  {
+   "text": "New line 3b has been added to this form. A flow-through entity is",
+   "box": [
+    324.0,
+    174.56799999999998,
+    557.28,
+    183.20799999999997
+   ]
+  },
+  {
+   "text": "required to complete this line to indicate that it has direct or indirect",
+   "box": [
+    316.08,
+    165.56799999999998,
+    559.8,
+    174.20799999999997
+   ]
+  },
+  {
+   "text": "Section references are to the Internal Revenue Code unless otherwise",
+   "box": [
+    34.56,
+    156.20799999999997,
+    286.2,
+    165.928
+   ]
+  },
+  {
+   "text": "foreign partners, owners, or beneficiaries when it provides the Form W-9",
+   "box": [
+    316.08,
+    155.84799999999996,
+    576.36,
+    165.20799999999997
+   ]
+  },
+  {
+   "text": "noted.",
+   "box": [
+    34.92,
+    147.56799999999998,
+    59.4,
+    155.84799999999996
+   ]
+  },
+  {
+   "text": "to another flow-through entity in which it has an ownership interest. This",
+   "box": [
+    316.08,
+    147.56799999999998,
+    574.92,
+    155.48799999999994
+   ]
+  },
+  {
+   "text": "Future developments. For the latest information about developments",
+   "box": [
+    34.92,
+    135.688,
+    286.56,
+    144.688
+   ]
+  },
+  {
+   "text": "change is intended to provide a flow-through entity with information",
+   "box": [
+    316.44,
+    138.56799999999998,
+    559.4399999999999,
+    147.20799999999997
+   ]
+  },
+  {
+   "text": "regarding the status of its indirect foreign partners, owners, or",
+   "box": [
+    316.44,
+    128.84799999999996,
+    538.92,
+    138.56799999999998
+   ]
+  },
+  {
+   "text": "related to Form W-9 and its instructions, such as legislation enacted",
+   "box": [
+    35.64,
+    126.68799999999999,
+    280.08,
+    134.96799999999996
+   ]
+  },
+  {
+   "text": "after they were published, go to www.irs.gov/Formw9.",
+   "box": [
+    35.28,
+    116.96799999999996,
+    231.84,
+    126.32799999999997
+   ]
+  },
+  {
+   "text": "beneficiaries, so that it can satisfy any applicable reporting",
+   "box": [
+    316.08,
+    119.84799999999996,
+    527.4,
+    129.56799999999998
+   ]
+  },
+  {
+   "text": "requirements. For example, a partnership that has any indirect foreign",
+   "box": [
+    316.08,
+    111.20799999999997,
+    565.92,
+    120.20799999999997
+   ]
+  },
+  {
+   "text": "What's New",
+   "box": [
+    34.92,
+    100.048,
+    105.11999999999999,
+    111.56799999999998
+   ]
+  },
+  {
+   "text": "partners may be required to complete Schedules K-2 and K-3. See the",
+   "box": [
+    316.44,
+    102.20799999999997,
+    569.52,
+    111.20799999999997
+   ]
+  },
+  {
+   "text": "Partnership Instructions for Schedules K-2 and K-3 (Form 1065).",
+   "box": [
+    316.08,
+    93.20799999999997,
+    546.84,
+    102.20799999999997
+   ]
+  },
+  {
+   "text": "Line 3a has been modified to clarify how a disregarded entity completes",
+   "box": [
+    34.56,
+    86.00800000000004,
+    293.76,
+    96.08799999999997
+   ]
+  },
+  {
+   "text": "this line. An LLC that is a disregarded entity should check the",
+   "box": [
+    35.28,
+    77.72799999999995,
+    255.95999999999998,
+    86.36799999999994
+   ]
+  },
+  {
+   "text": "Purpose of Form",
+   "box": [
+    317.15999999999997,
+    75.928,
+    412.91999999999996,
+    86.72799999999995
+   ]
+  },
+  {
+   "text": "appropriate box for the tax classification of its owner. Otherwise, it",
+   "box": [
+    34.92,
+    67.64800000000002,
+    275.03999999999996,
+    77.72799999999995
+   ]
+  },
+  {
+   "text": "should check the \u201cLLC\" box and enter its appropriate tax classification.",
+   "box": [
+    34.56,
+    59.00800000000004,
+    290.88,
+    68.72799999999995
+   ]
+  },
+  {
+   "text": "An individual or entity (Form W-9 requester) who is required to file an",
+   "box": [
+    316.44,
+    61.888000000000034,
+    563.04,
+    71.24799999999993
+   ]
+  },
+  {
+   "text": "information return with the IRS is giving you this form because they",
+   "box": [
+    315.36,
+    52.52800000000002,
+    556.92,
+    62.60799999999995
+   ]
+  },
+  {
+   "text": "Cat. No. 10231X",
+   "box": [
+    235.79999999999998,
+    36.327999999999975,
+    290.15999999999997,
+    45.68799999999999
+   ]
+  },
+  {
+   "text": "Form W-9 (Rev. 3-2024)",
+   "box": [
+    493.56,
+    35.60799999999995,
+    577.0799999999999,
+    47.12800000000004
+   ]
+  }
+ ],
+ "dpi": 200
+}

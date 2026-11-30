@@ -1,0 +1,92 @@
+# 1099 Desk rules. Only published IRS rules, each with its source. Where a rule needs judgment the desk flags the
+# vendor for the preparer's review instead of deciding. Not tax or legal advice; the official instructions govern.
+#
+# Sources (irs/forms/, provenance in irs/SOURCES.md):
+#   I  = Instructions for Forms 1099-MISC and 1099-NEC (Rev. December 2026), i1099mec.pdf
+#   W9 = Form W-9 (Rev. March 2024) incl. its Specific Instructions, fw9.pdf
+#   P  = Pub. 1099 (2026), https://www.irs.gov/publications/p1099 ("Increase in threshold ...")
+
+# Reporting thresholds by calendar year of payment.
+# I p.1 / P: "For tax years beginning after 2025 ... increased to $2,000" (was $600). Royalties stay $10 (I p.2).
+# Gross proceeds paid to an attorney (1099-MISC box 10) stay $600 in the Dec 2026 instructions (I p.2, box 10).
+# Years after 2026 are inflation-adjusted and not encoded: the desk refuses to guess and asks for the figure.
+[thresholds.2025]
+nec = 600.00
+rents = 600.00
+other = 600.00
+medical = 600.00
+royalties = 10.00
+attorney_proceeds = 600.00
+
+[thresholds.2026]
+nec = 2000.00
+rents = 2000.00
+other = 2000.00
+medical = 2000.00
+royalties = 10.00
+attorney_proceeds = 600.00
+
+# Payment kind -> form and box. Kinds come from the payment list's type column (see desk1099/payments.py aliases).
+# I p.2 (1099-MISC list), I "Specific Instructions for Form 1099-NEC", box instructions.
+[kinds.nec]
+form = "1099-NEC"
+box = "1a"
+threshold = "nec"
+corp_exempt = true          # I "Exceptions": generally payments to a corporation (incl. LLC taxed as C or S)
+[kinds.attorney_fees]
+form = "1099-NEC"
+box = "1a"
+threshold = "nec"
+corp_exempt = false         # I "Payments to corporations for legal services": the corp exemption does not apply
+[kinds.rents]
+form = "1099-MISC"
+box = "1"
+threshold = "rents"
+corp_exempt = true
+[kinds.royalties]
+form = "1099-MISC"
+box = "2"
+threshold = "royalties"
+corp_exempt = true
+[kinds.other]
+form = "1099-MISC"
+box = "3"
+threshold = "other"
+corp_exempt = true
+[kinds.medical]
+form = "1099-MISC"
+box = "6"
+threshold = "medical"
+corp_exempt = false         # I box 6: exemption for corporations does not apply to medical/health care payments
+[kinds.attorney_proceeds]
+form = "1099-MISC"
+box = "10"
+threshold = "attorney_proceeds"
+corp_exempt = false         # I "Reportable payments to corporations": gross proceeds paid to an attorney
+[kinds.goods]
+form = ""                   # I "Exceptions": merchandise, telegrams, telephone, freight, storage and similar items
+[kinds.card]
+form = ""                   # I p.1 "Form 1099-K": card and third-party network payments are reported by the PSE
+
+[dates]
+# I "Filing dates": 1099-NEC to the IRS by January 31; I "Statements to Recipients": recipient copies by January 31.
+# 1099-MISC to the IRS by February 28 on paper or March 31 electronically. A Saturday, Sunday or legal holiday moves
+# the date to the next business day (I "Filing dates"; IRC 7503: legal holidays in the District of Columbia,
+# 5 U.S.C. 6103 and D.C. Code 1-612.02). Shown as calendar facts only.
+recipient_copy = "01-31"
+nec_irs = "01-31"
+misc_irs_paper = "02-28"
+misc_irs_efile = "03-31"
+
+[tin]
+# W9 Part I: SSN (or ITIN) in the SSN boxes, else EIN. Structural checks only; the IRS TIN Matching program is the
+# real check and is not used here (no network). ITIN: area 9XX with a group in the published ITIN ranges.
+itin_groups = [[50, 65], [70, 88], [90, 92], [94, 99]]
+# EIN prefixes the IRS has assigned (irs.gov "How EINs are assigned and valid EIN prefixes"). An EIN with another
+# prefix is flagged for review, never rejected.
+ein_prefixes = [1,2,3,4,5,6,10,11,12,13,14,15,16,20,21,22,23,24,25,26,27,30,31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,50,51,52,53,54,55,56,57,58,59,60,61,62,63,64,65,66,67,68,71,72,73,74,75,76,77,80,81,82,83,84,85,86,87,88,90,91,92,93,94,95,98,99]
+
+[w9]
+# W9 line 4 exempt payee codes 1-13 (W9 p.3-4). The code exempts from backup withholding; whether a 1099 is still
+# required depends on the payment, so any code sends the vendor to review.
+exempt_payee_codes = ["1","2","3","4","5","6","7","8","9","10","11","12","13"]

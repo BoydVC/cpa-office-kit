@@ -1,0 +1,86 @@
+{
+  "id": "c3",
+  "name": "Brambleferry Veterinary PC",
+  "kind": "business",
+  "ein": "98-5301964",
+  "tin": "985301964",
+  "address": "9 Example Rd Ste 3",
+  "citystatezip": "Otterbridge Green, MD 21012",
+  "phone": "(410) 555-0190",
+  "tax_year": 2026,
+  "period": [
+    "2026-09-01",
+    "2026-09-30"
+  ],
+  "people": [
+    {
+      "first": "Quinlan",
+      "last": "Voss",
+      "ssn": "923-00-1560",
+      "ssn_last4": "1560"
+    }
+  ],
+  "accounts": [
+    {
+      "id": "chk",
+      "name": "Operating Checking",
+      "kind": "bank",
+      "last4": "1560",
+      "gl": "10100",
+      "use": "business",
+      "opening": 22140000,
+      "statement_end": 22332309
+    },
+    {
+      "id": "bcard",
+      "name": "Clinic Card",
+      "kind": "card",
+      "last4": "9044",
+      "gl": "21100",
+      "use": "business",
+      "opening": 433010,
+      "statement_end": 418852
+    }
+  ],
+  "prior_year": [
+    {
+      "type": "W2",
+      "payer": "Brambleferry Veterinary PC",
+      "person": "Quinlan Voss"
+    }
+  ],
+  "vendors": [
+    {
+      "name": "Saltcote Lab Services LLC",
+      "tin": "987728601",
+      "tin_type": "EIN",
+      "classification": "llc",
+      "llc_code": "C",
+      "address": "9 Example Yard Unit 1",
+      "citystatezip": "Pebblefen, MD 21061",
+      "kind": "nec",
+      "amount": 5640.0
+    },
+    {
+      "name": "Wattlebrook Janitorial",
+      "tin": "912808821",
+      "tin_type": "SSN",
+      "classification": "individual",
+      "person": "Odessa Coombs",
+      "address": "9 Example Yard Unit 2",
+      "citystatezip": "Quarryfen, MD 21204",
+      "kind": "nec",
+      "amount": 3960.0
+    },
+    {
+      "name": "Kestrel Point Software Inc",
+      "tin": "988839712",
+      "tin_type": "EIN",
+      "classification": "c_corp",
+      "address": "9 Example Yard Unit 3",
+      "citystatezip": "Tidefen Landing, MD 21222",
+      "kind": "nec",
+      "amount": 2100.0
+    }
+  ]
+}

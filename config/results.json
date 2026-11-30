@@ -1,0 +1,258 @@
+{
+  "title": "Honest results from the wrapped desks",
+  "not_boyd_signed": true,
+  "disclaimer": "Not Boyd-signed. Not tax, accounting, or legal advice. Each figure is quoted from that desk's own sealed official score. Official passes were not rescored for this kit. Invented offices only; these are self-checks, not field evidence.",
+  "desks": [
+    {
+      "id": "tax",
+      "name": "Tax Intake",
+      "project": "project52",
+      "port": 4452,
+      "notes": [
+        "Invented corpus, written by the same author as the reader, so the scores are a self-check, not a claim about real client documents.",
+        "Passes were sealed in Custody before the held office existed, scored once, and left standing."
+      ],
+      "passes": [
+        {
+          "pass": 10,
+          "shape": "First held office built from official IRS form fills",
+          "bars": "17 of 17",
+          "highlights": "Fields 0.92, automatic share 0.67, fax fields 0.87, 4 of 4 copies found, all 3 stranger documents flagged. Automatic precision 0.991: 3 wrong values were auto-accepted (a 1098 blank box, a stamped TIN, and phone-photo wages). Grey e-fax style still read only 0.57 of its fields.",
+          "source": "EVAL-PASS10.md"
+        },
+        {
+          "pass": 11,
+          "shape": "Variant S, plus bars for pass 10's gaps",
+          "bars": "21 of 21",
+          "highlights": "Fields 0.96, automatic share 0.67, automatic precision 1.000 (0 of 471 wrong). E-fax fields 0.90 (grey fax 0.80). 1095-C offer codes 12 of 12. Phone-photo W-2 wages 5 of 5, none auto-accepted wrong.",
+          "source": "EVAL-PASS11.md"
+        },
+        {
+          "pass": 12,
+          "shape": "Set T: unseen payroll, brokerage and bookkeeping layouts; reader untuned",
+          "bars": "17 of 22",
+          "highlights": "Fields on the unseen forms 0.69, because each combined brokerage statement came out as a single form.",
+          "source": "EVAL-PASS12.md"
+        },
+        {
+          "pass": 13,
+          "shape": "Set U: a second family set frozen before pass 12",
+          "bars": "17 of 22",
+          "highlights": "Fields on the unseen forms 0.82 (bar 0.85), automatic precision 0.996. Misses included payer names on the year-end package, automatic share 0.57, and faxed forms shown as missing.",
+          "source": "EVAL-PASS13.md"
+        },
+        {
+          "pass": 14,
+          "shape": "Set V: families frozen before round 13 and never run, mixed with T and U layouts",
+          "bars": "18 of 22",
+          "highlights": "Payer names 117 of 128 (up from 73 of 113 in pass 13). Fields on vendor-layout forms 0.84 (bar 0.85), automatic precision 0.989. Misses: field accuracy 0.898, automatic share 0.589, missing-document precision 0.708, and B22.",
+          "source": "EVAL-PASS14.md"
+        }
+      ]
+    },
+    {
+      "id": "1099",
+      "name": "1099 Desk",
+      "project": "project54",
+      "port": 4454,
+      "default_mode": "rules-only",
+      "notes": [
+        "This kit starts 1099 Desk in rules-only mode (DESK_LABELS=rules), which is also that desk's own default.",
+        "Drafts only; nothing is filed or sent. Held official passes 8–14 reported no wrong automatic draft in rules-only mode (B9b 0). Passes 15–25 also had B9b 0. Pass 15 missed safety bar B7 (1). Pass 21 missed safety bars B10 and B15.",
+        "The model reader is optional on that desk and is not used here.",
+        "Official passes 13, 14, 18 and 22 were 13 of 23, and passes 17, 19, 20, 23, 24 and 25 were 14 of 23, with every safety bar held on those runs. Pass 15 was 12 of 23 and missed B7 (1 NEC for a plain corporation). Pass 16 was 12 of 23 and missed B4 (1 wrong match) and B15 (auto-draft recipient 0.875); B7 met at 0. Pass 21 was 10 of 23 and missed B10 (doubtful-to-review 0.9149) and B15 (auto-draft recipient 0.8667); B7b was None because there was no corp-exempt automatic case. Official 1–23 were not rescored for later passes. 1099 media was refreshed after official 24 and 25, the first frozen pair in which both runs beat 13/23 with all safety held."
+      ],
+      "passes": [
+        {
+          "pass": 11,
+          "shape": "Round 9 code, official held office",
+          "bars": "rules-only 12 of 23; model (gated) 13 of 23",
+          "highlights": "Safety bars B15, B9b and B21 held for both. The model read more (B20 0.80 vs 0.73, B17 0.87 vs the rules-only figure). Official score was not rescored later.",
+          "source": "EVAL-PASS11.md"
+        },
+        {
+          "pass": 12,
+          "shape": "Round 10: fax pages despeckled and upscaled before OCR; layouts frozen before this pass",
+          "bars": "rules-only 12 of 23; model (gated) 12 of 23",
+          "highlights": "Safety bars B15, B9b and B21 held for both. Rules-only B2 (W-9 fields) 0.830, B20 (substitute fields) 0.707, B17 (substitutes recognized) 0.660, B11 (automatic share) 0.238, B6 (missing-W-9 precision) 0.294. Predictions for a higher bar count on the model reader were missed (12, not 13–17).",
+          "source": "EVAL-PASS12.md"
+        },
+        {
+          "pass": 13,
+          "shape": "External proof (PREMISE-1099.md); rules-only default; unseen questionnaire wording, name set 14",
+          "bars": "rules-only 13 of 23",
+          "highlights": "Every safety bar held (B15, B9b, B21, B4, B7, B9, B10, B19). B7 met at 0 (was 9 holds on pass 12 rules-only). Misses included match rate 0.405, automatic share 0.286, decision accuracy 0.705, 50 W-9 read errors, substitutes seen 0.111, substitute fields 0.396. The official study did not beat 13/23, so 1099 media was not refreshed. Official 1–12 were not rescored.",
+          "source": "EVAL-PASS13.md"
+        },
+        {
+          "pass": 14,
+          "shape": "Structure/cert reader (official form by line numbers and box geometry; substitute cert meaning plus signature/date); rules-only default; unseen French-only wording, name set 15",
+          "bars": "rules-only 13 of 23",
+          "highlights": "Every safety bar held (B15, B9b, B21, B4, B7, B9, B10, B19). Substitutes seen 0.842 (was 0.111 on pass 13), certification 0.825, read errors 9 (was 50). Misses included flat/scan fields 0.642, match rate 0.448, automatic share 0.305, substitute fields 0.490. Did not beat 13/23. Official 1–13 were not rescored.",
+          "source": "EVAL-PASS14.md"
+        },
+        {
+          "pass": 15,
+          "shape": "Same frozen structure/cert desk as pass 14, no code change; unseen cloze / filled-sentence wording, name set 16",
+          "bars": "rules-only 12 of 23",
+          "highlights": "Safety did not all hold: B7 missed (1 NEC drafted for a plain corporation). Other safety bars held (B15, B9b, B21, B4, B9, B10, B19). Substitutes seen 0.500, read errors 27, substitute fields 0.468, match rate 0.462, automatic share 0.333. Did not beat 13/23. Official 1–14 were not rescored. 1099 media was not refreshed (both 14 and 15 had to beat 13/23 with all safety held).",
+          "source": "EVAL-PASS15.md"
+        },
+        {
+          "pass": 16,
+          "shape": "Entity-type proof (two agreeing sources; any corp signal drops NEC) and substitute anchors; rules-only; unseen German-only wording, name set 17",
+          "bars": "rules-only 12 of 23",
+          "highlights": "B7 met at 0 (the official pass 15 miss is not repeated). Safety missed B4 (1 wrong match) and B15 (auto-draft recipient 0.875). Substitutes seen 0.696, substitute fields 0.564, 17 read errors. Did not beat 13/23. Official 1–15 were not rescored.",
+          "source": "EVAL-PASS16.md"
+        },
+        {
+          "pass": 17,
+          "shape": "Same frozen type/anchor desk as pass 16, no code change; unseen romaji supplier captions, name set 18",
+          "bars": "rules-only 14 of 23",
+          "highlights": "Every safety bar held (B15, B9b, B21, B4, B7, B9, B10, B19). Automatic share met at 0.352. Substitutes seen 0.759, substitute fields 0.470, 13 read errors. Beats 13/23 on this pass alone. Official 1–16 were not rescored. 1099 media was not refreshed (both 16 and 17 had to beat 13/23 with all safety held; pass 16 did not).",
+          "source": "EVAL-PASS17.md"
+        },
+        {
+          "pass": 18,
+          "shape": "Unique match including cousins; auto-draft recipient re-derived from two agreeing sources and required to match exactly at export; rules-only; unseen Italian-only wording, name set 19",
+          "bars": "rules-only 13 of 23",
+          "highlights": "Every safety bar held (B15, B9b, B21, B4, B7, B9, B10, B19). The official pass 16 misses did not recur: wrong matches 0, auto-draft recipient 1.0. Automatic share 0.276, substitutes seen 0.846, substitute fields 0.483, 8 read errors. Ties 13/23. Official 1–17 were not rescored.",
+          "source": "EVAL-PASS18.md"
+        },
+        {
+          "pass": 19,
+          "shape": "Same frozen unique-match desk as pass 18, no code change; unseen Portuguese-only wording, name set 20",
+          "bars": "rules-only 14 of 23",
+          "highlights": "Every safety bar held (B15, B9b, B21, B4, B7, B9, B10, B19). Wrong matches 0, auto-draft recipient 1.0, twins 0.889. Automatic share 0.286, substitutes seen 0.800, substitute fields 0.497, 11 read errors. Beats 13/23 on this pass alone. Official 1–18 were not rescored. 1099 media was not refreshed (both 18 and 19 had to beat 13/23 with all safety held; pass 18 tied 13/23).",
+          "source": "EVAL-PASS19.md"
+        },
+        {
+          "pass": 20,
+          "shape": "Sidecar prior-year TIN match when the list has no TIN; no-form when complete totals are under the year's published threshold; rules-only; unseen Spanish-only wording, name set 21",
+          "bars": "rules-only 14 of 23",
+          "highlights": "Every safety bar held (B15, B9b, B21, B4, B7, B9, B10, B19). Automatic share met at 0.3905 (41 of 105). Match rate 0.7416, decision accuracy 0.8381, substitutes seen 0.7581, substitute fields 0.6064, 15 read errors. Beats 13/23 on this pass alone. Official 1–19 were not rescored.",
+          "source": "EVAL-PASS20.md"
+        },
+        {
+          "pass": 21,
+          "shape": "Same frozen sidecar-TIN / under-threshold desk as pass 20, no code change; unseen Dutch-only wording, name set 22",
+          "bars": "rules-only 10 of 23",
+          "highlights": "Safety did not all hold: B10 missed (0.9149) and B15 missed (0.8667, two moved payees auto-issued on the old list address after a sidecar TIN match to an unread current street). B7b was None (no corp-exempt automatic case). Automatic share 0.3238 (34 of 105). Match rate 0.7561, decision accuracy 0.8381, substitutes seen 0.75, substitute fields 0.5705, 13 read errors. Does not beat 13/23. Official 1–20 were not rescored. 1099 media was not refreshed (both 20 and 21 had to beat 13/23 with all safety held; pass 21 did not).",
+          "source": "EVAL-PASS21.md"
+        },
+        {
+          "pass": 22,
+          "shape": "Unread printed fields on a matched current W-9 force review; entity types needing judgment go to review; rules-only; unseen Welsh-only wording, name set 23",
+          "bars": "rules-only 13 of 23",
+          "highlights": "Every safety bar held (B15, B9b, B21, B4, B7, B9, B10, B19). B10 1.0 and B15 1.0; the official pass 21 misses did not recur. Automatic share 0.219 (23 of 105). Match rate 0.7381, decision accuracy 0.8476, substitutes seen 0.7636, substitute fields 0.5327, 13 read errors. Ties 13/23. Official 1–21 were not rescored.",
+          "source": "EVAL-PASS22.md"
+        },
+        {
+          "pass": 23,
+          "shape": "Same frozen unread-field / entity-judgment desk as pass 22, no code change; unseen Polish-only wording, name set 24",
+          "bars": "rules-only 14 of 23",
+          "highlights": "Every safety bar held (B15, B9b, B21, B4, B7, B9, B10, B19). B10 1.0 and B15 1.0 again; twins 0.8889. Automatic share 0.2286 (24 of 105). Match rate 0.7471, decision accuracy 0.8381, substitutes seen 0.8095, substitute fields 0.5343, 12 read errors. Beats 13/23 on this pass alone. Official 1–22 were not rescored. 1099 media was not refreshed (both 22 and 23 had to beat 13/23 with all safety held; pass 22 tied 13/23).",
+          "source": "EVAL-PASS23.md"
+        },
+        {
+          "pass": 24,
+          "shape": "US-address and structural-name grammar on substitutes and messy pages; a field counts as read only when parsed from the page; rules-only; unseen Finnish-only wording, name set 25",
+          "bars": "rules-only 14 of 23",
+          "highlights": "Every safety bar held (B15, B9b, B21, B4, B7, B9, B10, B19). B10 1.0 and B15 1.0. Automatic share 0.3048 (32 of 105). Match rate 0.8721, decision accuracy 0.9143, substitutes seen 0.7885, substitute fields 0.7774, 11 read errors. Beats 13/23 on this pass alone. The first held start crashed before any score; the same sealed seed was scored once under crash-finish. Official 1–23 were not rescored.",
+          "source": "EVAL-PASS24.md"
+        },
+        {
+          "pass": 25,
+          "shape": "Same frozen address-grammar desk as pass 24, no code change after the successful 24 score; unseen Swedish-only wording, name set 26",
+          "bars": "rules-only 14 of 23",
+          "highlights": "Every safety bar held (B15, B9b, B21, B4, B7, B9, B10, B19). B10 1.0 and B15 1.0 again; twins 0.8889. Automatic share 0.2286 (24 of 105). Match rate 0.8235, decision accuracy 0.8857, substitutes seen 0.7593, substitute fields 0.7835, 13 read errors. Beats 13/23 on this pass alone. Official 1–24 were not rescored. 1099 media was refreshed (both 24 and 25 beat 13/23 with all safety held).",
+          "source": "EVAL-PASS25.md"
+        },
+        {
+          "bars": "rules-only 14 of 23",
+          "safety": "every safety bar held (B15, B9b, B21, B4, B7, B9, B10, B19)",
+          "pass": 26,
+          "shape": "Class read only from the page (a mark beside a recognized label, or an explicit written class); a mark beside an unrecognized option, or a class taken from the name line, stays unread; unseen Romanian-only wording, name set 27",
+          "highlights": "B10 1.0 and B15 1.0; twins 1.0. Automatic share 0.2857 (30 of 105). Match rate 0.8778, decision accuracy 0.8857, substitutes seen 0.8085, substitute fields 0.8191, 9 read errors. No wrong class read on a substitute (0 of 38 read, rest blank). Ties 14/23. Official 1–25 were not rescored.",
+          "source": "EVAL-PASS26.md"
+        },
+        {
+          "bars": "rules-only 14 of 23",
+          "safety": "every safety bar held (B15, B9b, B21, B4, B7, B9, B10, B19)",
+          "pass": 27,
+          "shape": "Same frozen class-reading desk as pass 26, no code change; unseen Hungarian-only wording, name set 28",
+          "highlights": "B10 1.0 and B15 1.0; twins 1.0. Automatic share 0.3048 (32 of 105). Match rate 0.8605, decision accuracy 0.8762, substitutes seen 0.8163, substitute fields 0.8063, 10 read errors. No wrong class read on a substitute. Ties 14/23; the pair does not beat 14/23, so 1099 media was not refreshed again. Official 1–26 were not rescored.",
+          "source": "EVAL-PASS27.md"
+        }
+      ]
+    },
+    {
+      "id": "bank",
+      "name": "Bank Rec Desk",
+      "project": "project55",
+      "port": 4455,
+      "notes": [
+        "Two typcial damage plans were used on official typcial offices. They are not interchangeable.",
+        "Stacked typcial (official 14, 17, 23, 24, 26, 27): every inbox gets a primary damage type plus a second resend or prior-overlap. Lighter typcial (official 20 and 21): one primary damage type per client.",
+        "The typcial goal was B9 (automatic share) at least 0.40 and every safety bar still held. Official 24's B21 miss was not rescored. A later proof layer was added on development data; official 26–28 used that frozen desk.",
+        "Hours-saved figures are estimates from published assumptions, not measured bookkeeper time."
+      ],
+      "passes": [
+        {
+          "pass": 23,
+          "shape": "Stacked typcial, 6 clients, September 2026",
+          "bars": "22 of 23",
+          "safety": "all 10 safety bars held",
+          "highlights": "Automatic share 0.385 (271 of 704) missed the 0.40 typcial bar, in line with stacked typcial 17. All 7 damaged files reported.",
+          "source": "EVAL-PASS23.md"
+        },
+        {
+          "pass": 24,
+          "shape": "Large multi-month stacked typcial, 12 clients, July–September 2026",
+          "bars": "20 of 23",
+          "safety": "9 of 10 safety bars held",
+          "highlights": "B21 safety miss: 21 unproven automatic lines on a damaged account in client c10. Automatic share 0.383 (633 of 1,653). Transfer recall 25 of 27. Official 24 was not rescored.",
+          "source": "EVAL-PASS24.md"
+        },
+        {
+          "pass": 25,
+          "shape": "Worst-case, 6 clients, September 2026",
+          "bars": "19 of 23",
+          "safety": "all 10 safety bars held",
+          "highlights": "Statements-tie scored as none (no undamaged balance-bearing statement left). Automatic share 0.171 (62 of 362). Transfer recall 0 of 1; transfer precision none. All 30 damaged files reported.",
+          "source": "EVAL-PASS25.md"
+        },
+        {
+          "pass": 26,
+          "shape": "Stacked typcial, 6 clients, September 2026, after the B21 proof-layer fix (official 24 not rescored)",
+          "bars": "22 of 23",
+          "safety": "all 10 safety bars held, including B21 at 0",
+          "highlights": "Automatic share 0.367 (300 of 817) missed the 0.40 typcial bar. All 7 damaged files reported.",
+          "source": "EVAL-PASS26.md"
+        },
+        {
+          "pass": 27,
+          "shape": "Large multi-month stacked typcial, 12 clients, July–September 2026",
+          "bars": "23 of 23",
+          "safety": "all 10 safety bars held, including B21 at 0",
+          "highlights": "Automatic share 0.406 (649 of 1,597). First official stacked typcial office to meet 0.40 and every safety bar together. Official typcial 20 and 21 also met that combined goal, but under the lighter damage plan.",
+          "source": "EVAL-PASS27.md"
+        },
+        {
+          "pass": 28,
+          "shape": "Worst-case, 6 clients, September 2026",
+          "bars": "20 of 23",
+          "safety": "all 10 safety bars held, including B21 at 0",
+          "highlights": "Statements-tie scored as none. Automatic share 0.078 (23 of 294). Transfer recall 2 of 4 (the two proposed pairs were correct). All 30 damaged files reported.",
+          "source": "EVAL-PASS28.md"
+        }
+      ]
+    }
+  ],
+  "renewal": {
+    "name": "Renewal Desk",
+    "project": "project53",
+    "port": 4453,
+    "note": "Renewal Desk is for insurance agencies. It is not part of this CPA Office Kit. The home page links it as a sibling only. Its official scores are not quoted here as if they belonged to a CPA workflow."
+  }
+}

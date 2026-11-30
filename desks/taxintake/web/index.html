@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<link rel="icon" href="data:,">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tax Intake</title>
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<header>
+  <div class="brand"><h1>Tax Intake</h1><span class="v" id="ver"></span></div>
+  <nav id="tabs">
+    <a href="#clients" data-k="1"><kbd>1</kbd> Clients</a>
+    <a href="#review" data-k="2"><kbd>2</kbd> Review <span id="qn" class="count"></span></a>
+    <a href="#docs" data-k="3"><kbd>3</kbd> Documents</a>
+    <a href="#hours" data-k="4"><kbd>4</kbd> Time saved</a>
+  </nav>
+  <div class="batch"><label for="batchsel">Batch</label><select id="batchsel"></select></div>
+</header>
+<p id="line" class="line"></p>
+<main id="view"></main>
+<div id="help" class="help-overlay" hidden>
+  <div class="box">
+    <h2>Keys</h2>
+    <table class="keys">
+      <tr><td><kbd>1</kbd>–<kbd>4</kbd></td><td>Clients, Review, Documents, Time saved</td></tr>
+      <tr><td><kbd>j</kbd> <kbd>k</kbd></td><td>next / previous row or review item</td></tr>
+      <tr><td><kbd>Enter</kbd></td><td>open the row; in Review, accept the value shown</td></tr>
+      <tr><td><kbd>e</kbd></td><td>Review: edit the value (Enter saves, Esc cancels)</td></tr>
+      <tr><td><kbd>1</kbd>–<kbd>9</kbd> with <kbd>Alt</kbd></td><td>Review: take candidate value N from the page</td></tr>
+      <tr><td><kbd>b</kbd></td><td>Review: the box is blank (saves an empty value)</td></tr>
+      <tr><td><kbd>s</kbd></td><td>Review: skip for now</td></tr>
+      <tr><td><kbd>z</kbd></td><td>Review: zoom out to the whole page and back</td></tr>
+      <tr><td><kbd>x</kbd></td><td>Clients: export the open client (XLSX, organizer PDF, letter draft)</td></tr>
+      <tr><td><kbd>l</kbd></td><td>Clients: show the missing-documents letter draft</td></tr>
+      <tr><td><kbd>[</kbd> <kbd>]</kbd></td><td>Documents: previous / next page</td></tr>
+      <tr><td><kbd>n</kbd></td><td>Documents: this is not a copy of another document</td></tr>
+      <tr><td><kbd>Esc</kbd></td><td>back, close</td></tr>
+      <tr><td><kbd>?</kbd></td><td>this help</td></tr>
+    </table>
+    <p class="dim">Nothing leaves this computer. Letters are drafts; the desk never sends anything.</p>
+  </div>
+</div>
+<div id="toast" class="toast" hidden></div>
+<script src="/static/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,41 @@
+# Tax Intake settings. Every minute figure is an ASSUMPTION until a pilot measures it (./ti hours shows both).
+
+[firm]
+name = "Demo practice"                       # shown on exports and the client letter
+description = "Small CPA and bookkeeping practice: individual returns, small business books"
+collects_owed = "no"                         # screening answers (the desk refuses collections and legal work)
+legal_work = "no"
+preparer = "Your preparer"                   # signs the missing-documents letter draft
+phone = "(410) 555-0100"
+
+[review]
+auto_threshold = 0.80                        # fields at/above this confidence skip review (calibrated on dev only)
+
+[minutes_today]
+# Manual handling today, per document: open, identify, key the fields into the organizer, file it.
+W2 = 4.0
+"1099-NEC" = 2.5
+"1099-MISC" = 3.0
+"1099-INT" = 2.5
+"1099-DIV" = 3.0
+"1099-B" = 6.0
+"1098" = 3.0
+"K-1" = 8.0
+"1095-A" = 4.0
+"1095-C" = 1.5
+OTHER = 1.5
+sort_per_doc = 0.75                          # sorting a mixed pile into client folders
+checklist_per_client = 10.0                  # comparing against last year's organizer
+letter_per_client = 8.0                      # writing the 'still need' letter (clients with something missing)
+
+[minutes_with_desk]
+# Copied from Ops Kit config/kit.toml [assumptions] (project50), likely case.
+handling_per_doc = 0.5
+review_base = 0.5                            # per document with at least one field in review
+review_per_field = 0.1
+checklist_per_client = 2.0
+letter_per_client = 2.0
+
+[money]
+hourly_cost = 32                             # Ops Kit [defaults] hourly_cost
+pilot_fee = 1500                             # Ops Kit [price] pilot

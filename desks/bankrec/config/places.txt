@@ -1,0 +1,28 @@
+# Towns the desk always treats as places, not payee words. The desk also learns towns from the statement lines.
+# Edit for your office's area. Anne Arundel County and Baltimore area to start.
+ANNAPOLIS
+ARNOLD
+BALTIMORE
+BROOKLYN PARK
+CROFTON
+CROWNSVILLE
+DAVIDSONVILLE
+EDGEWATER
+ELKRIDGE
+ELLICOTT CITY
+GAMBRILLS
+GLEN BURNIE
+HANOVER
+LINTHICUM
+MILLERSVILLE
+ODENTON
+PASADENA
+SEVERN
+SEVERNA PARK
+TOWSON
+CATONSVILLE
+COLUMBIA
+DUNDALK
+ESSEX
+PARKVILLE
+PIKESVILLE

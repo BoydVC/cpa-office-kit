@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>New client — Bank Rec Desk</title>
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<header>
+  <div class="brand"><h1>Bank Rec Desk</h1><span class="v">New client</span></div>
+  <nav><a href="/">Back to the desk</a></nav>
+</header>
+<main class="setup">
+  <h2>Set up a new client</h2>
+  <p class="dim">This writes a client.json and an empty inbox on this computer. Use an invented business name and an invented EIN in the 98-xxxxxxx range. Nothing is filed or sent.</p>
+  <form id="f">
+    <label>Business name <input name="name" required placeholder="Harbor Oak Tile LLC"></label>
+    <label>Invented EIN <input name="ein" required placeholder="98-1234567" pattern="98-[0-9]{7}"></label>
+    <label>Period <input name="period" required placeholder="2026-09"></label>
+    <label>Save in <input name="out" placeholder="leave blank for clients/&lt;id&gt;"></label>
+    <h3>Accounts</h3>
+    <p class="dim">Each line is id, kind (bank or card), last four digits, opening balance in dollars, and an optional statement ending (for a card export with no printed total).</p>
+    <textarea name="accounts" rows="4" required>chk,bank,1111,10000
+bcard,card,3333,200,240</textarea>
+    <p><button class="primary" type="submit">Write client.json</button></p>
+  </form>
+  <pre id="out" class="dim"></pre>
+</main>
+<script>
+document.getElementById("f").addEventListener("submit", async ev => {
+  ev.preventDefault();
+  const fd = new FormData(ev.target);
+  const accounts = fd.get("accounts").split("\n").map(s => s.trim()).filter(Boolean);
+  const body = {name: fd.get("name"), ein: fd.get("ein"), period: fd.get("period"), accounts};
+  if (fd.get("out")) body.out = fd.get("out");
+  const r = await fetch("/api/new-client", {method: "POST", headers: {"Content-Type": "application/json"}, body: JSON.stringify(body)});
+  const j = await r.json();
+  document.getElementById("out").textContent = r.ok
+    ? ("Wrote " + j.path + "\nPut statements in " + j.inbox + "\nThen run:\n  ./br run --client " + j.path + " --inbox " + j.inbox + " --batch " + j.client.id)
+    : ("Not done: " + (j.error || r.status));
+});
+</script>
+</body>
+</html>

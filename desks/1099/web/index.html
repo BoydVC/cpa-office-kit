@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>1099 Desk</title>
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<header>
+  <div class="brand"><h1>1099 Desk</h1><span class="v" id="ver"></span></div>
+  <nav id="tabs">
+    <a data-tab="queue" class="on">Queue <span class="count" id="qcount"></span></a>
+    <a data-tab="vendors">Vendors</a>
+    <a data-tab="w9s">W-9s</a>
+    <a data-tab="totals">Totals</a>
+    <a data-tab="exports">Drafts</a>
+    <a data-tab="classq">Class <span class="count" id="ccount"></span></a>
+  </nav>
+  <div class="batch"><label for="batch">Batch</label> <select id="batch"></select> <kbd>?</kbd></div>
+</header>
+<p class="line" id="line"></p>
+<p class="draft">Drafts for the preparer only. Nothing is filed, e-filed, mailed or emailed. Not tax or legal advice.</p>
+<main>
+  <section id="queue"></section>
+  <section id="vendors" hidden></section>
+  <section id="w9s" hidden></section>
+  <section id="totals" hidden></section>
+  <section id="exports" hidden></section>
+  <section id="classq" hidden></section>
+</main>
+<div id="help" class="overlay" hidden>
+  <div class="card">
+    <h2>Keys</h2>
+    <table class="keys">
+      <tr><td><kbd>j</kbd> <kbd>k</kbd></td><td>next / previous item</td></tr>
+      <tr><td><kbd>a</kbd></td><td>approve the desk's call</td></tr>
+      <tr><td><kbd>f</kbd></td><td>fix: change the decision or the recipient details (<kbd>Enter</kbd> saves, <kbd>Esc</kbd> cancels)</td></tr>
+      <tr><td><kbd>s</kbd></td><td>skip for now</td></tr>
+      <tr><td><kbd>u</kbd></td><td>reopen the selected item</td></tr>
+      <tr><td><kbd>c</kbd></td><td>unread-class screen (vendors whose class was not read from the page)</td></tr>
+      <tr><td><kbd>1</kbd>–<kbd>8</kbd> on that screen</td><td>Individual, C corp, S corp, Partnership, Trust, LLC-C, LLC-S, LLC-P</td></tr>
+      <tr><td><kbd>1</kbd>-<kbd>5</kbd> elsewhere</td><td>Queue, Vendors, W-9s, Totals, Drafts</td></tr>
+      <tr><td><kbd>e</kbd></td><td>write the drafts (forms, workbook, letters)</td></tr>
+      <tr><td><kbd>b</kbd></td><td>next batch</td></tr>
+      <tr><td><kbd>?</kbd></td><td>this help</td></tr>
+    </table>
+    <p class="dim">Only doubtful or incomplete vendors reach the queue. Everything else was decided by published rules
+      (config/rules.toml) and is listed under Vendors.</p>
+  </div>
+</div>
+<div id="toast" hidden></div>
+<script src="/app.js"></script>
+</body>
+</html>

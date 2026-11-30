@@ -1,0 +1,16 @@
+{
+  "interfaces": [
+    "lo"
+  ],
+  "outbound_test": "blocked: Network is unreachable",
+  "seconds": 14.29,
+  "ok": true,
+  "tax_docs": 10,
+  "forms": 7,
+  "bank_txns": 70,
+  "packet_ready": true,
+  "at": "2026-11-28 16:16:05 EST",
+  "command": "unshare -rn ./kit _airgap-run",
+  "exit": 0,
+  "not_boyd_signed": true
+}

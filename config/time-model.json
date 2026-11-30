@@ -1,0 +1,12 @@
+{
+  "label": "Illustrative estimate, not a measurement. Minutes a person might spend by hand per item; edit these to match your office.",
+  "minutes": {
+    "tax_document_keyed": 6,
+    "vendor_w9_checked": 4,
+    "form_1099_drafted": 5,
+    "bank_line_coded": 1.5,
+    "statement_tied_out": 8,
+    "review_item_confirmed": 1
+  },
+  "not_boyd_signed": true
+}

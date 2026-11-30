@@ -1,0 +1,5624 @@
+{
+"W2": {
+"form": "fw2",
+"page": [
+612.0,
+792.0
+],
+"lines": [
+[
+"a Employee\u2019s social security number",
+157.2,
+37.2,
+274.0,
+45.5
+],
+[
+"OMB No. 1545-0029",
+288.7,
+48.3,
+353.7,
+56.5
+],
+[
+"Safe, accurate,",
+362.0,
+38.2,
+412.2,
+46.5
+],
+[
+"FAST! Use",
+362.0,
+46.6,
+396.6,
+54.9
+],
+[
+"Visit the IRS website at",
+500.8,
+38.3,
+572.9,
+46.5
+],
+[
+"www.irs.gov/efile.",
+500.8,
+46.6,
+560.8,
+54.9
+],
+[
+"b Employer identification number (EIN)",
+42.0,
+61.2,
+164.3,
+69.5
+],
+[
+"1 Wages, tips, other compensation",
+338.7,
+61.2,
+442.7,
+69.5
+],
+[
+"2 Federal income tax withheld",
+461.1,
+61.2,
+558.9,
+69.5
+],
+[
+"c Employer\u2019s name, address, and ZIP code",
+42.0,
+85.2,
+179.2,
+93.5
+],
+[
+"3 Social security wages",
+338.7,
+85.2,
+416.3,
+93.5
+],
+[
+"4 Social security tax withheld",
+461.1,
+85.2,
+556.3,
+93.5
+],
+[
+"5 Medicare wages and tips",
+338.7,
+109.2,
+427.0,
+117.5
+],
+[
+"6 Medicare tax withheld",
+461.1,
+109.2,
+539.8,
+117.5
+],
+[
+"7 Social security tips",
+338.7,
+133.2,
+407.4,
+141.5
+],
+[
+"8 Allocated tips",
+461.1,
+133.2,
+513.5,
+141.5
+],
+[
+"10 Dependent care benefits",
+457.6,
+157.2,
+548.1,
+165.5
+],
+[
+"d Control number",
+42.0,
+157.2,
+99.2,
+165.5
+],
+[
+"11 Nonqualified plans",
+335.2,
+169.2,
+407.0,
+177.5
+],
+[
+"e Employee\u2019s first name and initial",
+42.0,
+181.2,
+151.0,
+189.5
+],
+[
+"Last name",
+176.8,
+181.3,
+209.5,
+189.5
+],
+[
+"12a See instructions for box 12",
+457.6,
+181.2,
+555.5,
+189.5
+],
+[
+"Statutory",
+348.6,
+192.8,
+369.1,
+198.6
+],
+[
+"employee",
+348.6,
+197.8,
+370.4,
+203.6
+],
+[
+"Retirement",
+384.6,
+192.8,
+409.1,
+198.6
+],
+[
+"Third-party",
+420.6,
+192.8,
+445.3,
+198.6
+],
+[
+"sick pay",
+420.6,
+197.8,
+439.0,
+203.6
+],
+[
+"14a Other",
+335.2,
+217.2,
+366.5,
+225.5
+],
+[
+"14b Treasury Tipped Occupation Code(s)",
+335.2,
+265.2,
+451.9,
+273.5
+],
+[
+"f Employee\u2019s address and ZIP code",
+42.0,
+277.2,
+155.7,
+285.5
+],
+[
+"15 State",
+38.0,
+289.2,
+63.0,
+297.5
+],
+[
+"16 State wages, tips, etc. 17 State income tax",
+197.4,
+289.2,
+348.4,
+297.5
+],
+[
+"Employer\u2019s state ID number",
+70.8,
+289.3,
+157.8,
+297.5
+],
+[
+"W-2 Wage and Tax Statement",
+57.6,
+335.8,
+231.9,
+364.7
+],
+[
+"Copy B\u2014To Be Filed With Employee\u2019s FEDERAL Tax Return.",
+36.0,
+363.3,
+265.8,
+372.9
+],
+[
+"This information is being furnished to the Internal Revenue Service.",
+36.0,
+373.1,
+274.9,
+382.4
+],
+[
+"18 Local wages, tips, etc. 19 Local income tax",
+363.0,
+289.2,
+514.5,
+297.5
+],
+[
+"a Employee\u2019s social security number",
+157.2,
+433.2,
+274.0,
+441.5
+],
+[
+"OMB No. 1545-0029",
+288.7,
+444.3,
+353.7,
+452.5
+],
+[
+"20 Locality name",
+528.6,
+289.2,
+574.1,
+297.5
+],
+[
+"Department of the Treasury\u2014Internal Revenue Service",
+405.5,
+340.3,
+576.0,
+348.5
+],
+[
+"Safe, accurate,",
+362.0,
+434.2,
+412.2,
+442.5
+],
+[
+"FAST! Use",
+362.0,
+442.6,
+396.6,
+450.9
+],
+[
+"Visit the IRS website at",
+500.8,
+434.3,
+572.9,
+442.5
+],
+[
+"www.irs.gov/efile.",
+500.8,
+442.6,
+560.8,
+450.9
+],
+[
+"b Employer identification number (EIN)",
+42.0,
+457.2,
+164.3,
+465.5
+],
+[
+"1 Wages, tips, other compensation",
+338.7,
+457.2,
+442.7,
+465.5
+],
+[
+"2 Federal income tax withheld",
+461.1,
+457.2,
+558.9,
+465.5
+],
+[
+"c Employer\u2019s name, address, and ZIP code",
+42.0,
+481.2,
+179.2,
+489.5
+],
+[
+"3 Social security wages",
+338.7,
+481.2,
+416.3,
+489.5
+],
+[
+"4 Social security tax withheld",
+461.1,
+481.2,
+556.3,
+489.5
+],
+[
+"5 Medicare wages and tips",
+338.7,
+505.2,
+427.0,
+513.5
+],
+[
+"6 Medicare tax withheld",
+461.1,
+505.2,
+539.8,
+513.5
+],
+[
+"7 Social security tips",
+338.7,
+529.2,
+407.4,
+537.5
+],
+[
+"8 Allocated tips",
+461.1,
+529.2,
+513.5,
+537.5
+],
+[
+"10 Dependent care benefits",
+457.6,
+553.2,
+548.1,
+561.5
+],
+[
+"d Control number",
+42.0,
+553.2,
+99.2,
+561.5
+],
+[
+"11 Nonqualified plans",
+335.2,
+565.2,
+407.0,
+573.5
+],
+[
+"e Employee\u2019s first name and initial",
+42.0,
+577.2,
+151.0,
+585.5
+],
+[
+"Last name",
+176.8,
+577.3,
+209.5,
+585.5
+],
+[
+"12a See instructions for box 12",
+457.6,
+577.2,
+555.5,
+585.5
+],
+[
+"Statutory",
+348.6,
+588.8,
+369.1,
+594.6
+],
+[
+"employee",
+348.6,
+593.8,
+370.4,
+599.6
+],
+[
+"Retirement",
+384.6,
+588.8,
+409.1,
+594.6
+],
+[
+"Third-party",
+420.6,
+588.8,
+445.3,
+594.6
+],
+[
+"sick pay",
+420.6,
+593.8,
+439.0,
+599.6
+],
+[
+"14a Other",
+335.2,
+613.2,
+366.5,
+621.5
+],
+[
+"14b Treasury Tipped Occupation Code(s)",
+335.2,
+661.2,
+451.9,
+669.5
+],
+[
+"f Employee\u2019s address and ZIP code",
+42.0,
+673.2,
+155.7,
+681.5
+],
+[
+"15 State",
+38.0,
+685.2,
+63.0,
+693.5
+],
+[
+"Employer\u2019s state ID number",
+70.8,
+685.3,
+157.8,
+693.5
+],
+[
+"16 State wages, tips, etc. 17 State income tax",
+197.4,
+685.2,
+348.4,
+693.5
+],
+[
+"W-2 Wage and Tax Statement",
+57.6,
+731.8,
+231.9,
+760.7
+],
+[
+"Copy B\u2014To Be Filed With Employee\u2019s FEDERAL Tax Return.",
+36.0,
+759.3,
+265.8,
+768.9
+],
+[
+"This information is being furnished to the Internal Revenue Service.",
+36.0,
+769.1,
+274.9,
+778.4
+],
+[
+"18 Local wages, tips, etc. 19 Local income tax",
+363.0,
+685.2,
+514.5,
+693.5
+],
+[
+"20 Locality name",
+528.6,
+685.2,
+574.1,
+693.5
+],
+[
+"Department of the Treasury\u2014Internal Revenue Service",
+405.5,
+736.3,
+576.0,
+744.5
+]
+],
+"fields": {
+"employee_ssn": [
+[
+[
+153.2,
+48.0,
+278.8,
+60.0
+]
+],
+[
+[
+153.2,
+444.0,
+278.8,
+456.0
+]
+]
+],
+"employer_ein": [
+[
+[
+38.0,
+72.0,
+330.2,
+84.0
+]
+],
+[
+[
+38.0,
+468.0,
+330.2,
+480.0
+]
+]
+],
+"employer_name": [
+[
+[
+38.0,
+96.0,
+330.2,
+156.0
+]
+],
+[
+[
+38.0,
+492.0,
+330.2,
+552.0
+]
+]
+],
+"employee_name": [
+[
+[
+38.0,
+192.0,
+171.8,
+204.0
+],
+[
+173.8,
+192.0,
+308.6,
+204.0
+]
+],
+[
+[
+38.0,
+588.0,
+171.8,
+600.0
+],
+[
+173.8,
+588.0,
+308.6,
+600.0
+]
+]
+],
+"wages": [
+[
+[
+333.2,
+72.0,
+451.6,
+84.0
+]
+],
+[
+[
+333.2,
+468.0,
+451.6,
+480.0
+]
+]
+],
+"fed_withheld": [
+[
+[
+455.6,
+72.0,
+574.0,
+84.0
+]
+],
+[
+[
+455.6,
+468.0,
+574.0,
+480.0
+]
+]
+],
+"ss_wages": [
+[
+[
+332.2,
+96.0,
+452.6,
+108.0
+]
+],
+[
+[
+332.2,
+492.0,
+452.6,
+504.0
+]
+]
+],
+"ss_tax": [
+[
+[
+454.6,
+96.0,
+574.0,
+108.0
+]
+],
+[
+[
+454.6,
+492.0,
+574.0,
+504.0
+]
+]
+],
+"medicare_wages": [
+[
+[
+332.2,
+120.0,
+452.6,
+132.0
+]
+],
+[
+[
+332.2,
+516.0,
+452.6,
+528.0
+]
+]
+],
+"medicare_tax": [
+[
+[
+454.6,
+120.0,
+574.0,
+132.0
+]
+],
+[
+[
+454.6,
+516.0,
+574.0,
+528.0
+]
+]
+],
+"state_wages": [
+[
+[
+195.4,
+300.0,
+279.8,
+312.0
+]
+],
+[
+[
+195.4,
+696.0,
+279.8,
+708.0
+]
+]
+],
+"state_tax": [
+[
+[
+281.8,
+300.0,
+359.0,
+312.0
+]
+],
+[
+[
+281.8,
+696.0,
+359.0,
+708.0
+]
+]
+]
+}
+},
+"1099-NEC": {
+"form": "f1099nec",
+"page": [
+612.0,
+792.0
+],
+"lines": [
+[
+"CORRECTED (if checked)",
+259.2,
+23.6,
+374.0,
+35.3
+],
+[
+"PAYER\u2019S name",
+54.4,
+37.3,
+102.9,
+45.5
+],
+[
+"OMB No. 1545-0116",
+399.5,
+38.3,
+464.5,
+46.5
+],
+[
+"Form 1099-NEC",
+398.6,
+52.5,
+465.4,
+64.4
+],
+[
+"Street address",
+54.4,
+73.3,
+100.3,
+81.5
+],
+[
+"Room or suite no.",
+212.8,
+73.3,
+268.6,
+81.5
+],
+[
+"City or town",
+54.4,
+97.3,
+92.4,
+105.5
+],
+[
+"Telephone number",
+212.8,
+97.3,
+271.5,
+105.5
+],
+[
+"(Rev. December 2026)",
+397.9,
+72.9,
+466.1,
+81.1
+],
+[
+"Nonemployee",
+503.7,
+57.0,
+576.0,
+70.2
+],
+[
+"Compensation",
+499.4,
+70.2,
+576.0,
+83.4
+],
+[
+"For calendar year",
+402.8,
+85.2,
+461.2,
+93.5
+],
+[
+"1a Nonemployee compensation",
+299.2,
+109.2,
+398.9,
+117.5
+],
+[
+"State or province",
+54.4,
+121.3,
+106.5,
+129.5
+],
+[
+"Country",
+176.8,
+121.3,
+201.7,
+129.5
+],
+[
+"PAYER\u2019S TIN",
+54.4,
+145.3,
+96.4,
+153.5
+],
+[
+"RECIPIENT\u2019S TIN",
+176.8,
+145.3,
+231.8,
+153.5
+],
+[
+"Copy B",
+541.4,
+112.5,
+576.0,
+124.4
+],
+[
+"ZIP or foreign postal code",
+212.8,
+121.3,
+290.8,
+129.5
+],
+[
+"1b Cash tips",
+299.2,
+145.2,
+338.9,
+153.5
+],
+[
+"For Recipient",
+518.5,
+133.5,
+576.0,
+144.2
+],
+[
+"1c TTOC",
+400.0,
+145.2,
+428.3,
+153.5
+],
+[
+"1d Overtime compensation",
+299.2,
+181.2,
+384.1,
+189.5
+],
+[
+"RECIPIENT\u2019S name",
+55.4,
+181.3,
+116.8,
+189.5
+],
+[
+"Street address",
+54.4,
+217.3,
+100.3,
+225.5
+],
+[
+"Apt. no.",
+248.8,
+217.3,
+273.4,
+225.5
+],
+[
+"2 Payer made direct sales totaling $5,000 or more of",
+299.2,
+217.2,
+467.0,
+225.5
+],
+[
+"consumer products to recipient for resale",
+308.7,
+225.7,
+437.8,
+233.9
+],
+[
+"City or town",
+54.4,
+241.3,
+92.4,
+249.5
+],
+[
+"3 Excess golden parachute payments",
+299.2,
+253.2,
+420.8,
+261.5
+],
+[
+"State or province",
+54.4,
+265.3,
+108.1,
+273.5
+],
+[
+"Country",
+176.8,
+265.3,
+201.7,
+273.5
+],
+[
+"ZIP or foreign postal code",
+212.8,
+265.3,
+290.8,
+273.5
+],
+[
+"4 Federal income tax withheld",
+299.2,
+289.2,
+397.0,
+297.5
+],
+[
+"This is important tax",
+498.9,
+166.3,
+576.0,
+176.2
+],
+[
+"information and is",
+508.0,
+175.8,
+576.0,
+185.7
+],
+[
+"being furnished to",
+507.4,
+185.3,
+576.0,
+195.2
+],
+[
+"the IRS. If you are",
+508.2,
+194.8,
+576.0,
+204.7
+],
+[
+"required to file a",
+514.5,
+204.3,
+576.0,
+214.2
+],
+[
+"return, a negligence",
+500.8,
+213.8,
+576.0,
+223.8
+],
+[
+"penalty or other",
+516.2,
+223.3,
+576.0,
+233.3
+],
+[
+"sanction may be",
+513.3,
+232.8,
+576.0,
+242.8
+],
+[
+"imposed on you if",
+508.1,
+242.4,
+576.0,
+252.3
+],
+[
+"this income is",
+523.7,
+251.9,
+576.0,
+261.8
+],
+[
+"taxable and the IRS",
+501.4,
+261.4,
+576.0,
+271.3
+],
+[
+"determines that it",
+509.7,
+270.9,
+576.0,
+280.8
+],
+[
+"has not been",
+526.6,
+280.4,
+576.0,
+290.3
+],
+[
+"reported.",
+541.2,
+289.9,
+576.0,
+299.8
+],
+[
+"5 State tax withheld",
+299.2,
+325.2,
+365.2,
+333.5
+],
+[
+"Account number (see instructions)",
+54.4,
+325.3,
+161.2,
+333.5
+],
+[
+"Form 1099-NEC (Rev. 12-2026)",
+50.4,
+359.4,
+164.7,
+371.3
+],
+[
+"(keep for your records)",
+184.2,
+363.3,
+255.0,
+371.5
+],
+[
+"www.irs.gov/Form1099NEC",
+294.7,
+363.3,
+382.1,
+371.5
+],
+[
+"6 State/Payer\u2019s state no.",
+400.0,
+325.2,
+481.0,
+333.5
+],
+[
+"7 State income",
+500.8,
+325.2,
+551.9,
+333.5
+],
+[
+"Department of the Treasury - Internal Revenue Service",
+405.9,
+363.3,
+576.0,
+371.5
+]
+],
+"fields": {
+"payer_name": [
+[
+[
+52.4,
+48.0,
+294.2,
+72.0
+]
+]
+],
+"payer_tin": [
+[
+[
+52.4,
+156.0,
+171.8,
+180.0
+]
+]
+],
+"recipient_tin": [
+[
+[
+173.8,
+156.0,
+294.2,
+180.0
+]
+]
+],
+"recipient_name": [
+[
+[
+52.4,
+192.0,
+294.2,
+216.0
+]
+]
+],
+"nonemployee_comp": [
+[
+[
+309.6,
+132.0,
+494.8,
+144.0
+]
+]
+],
+"fed_withheld": [
+[
+[
+309.6,
+312.0,
+494.8,
+324.0
+]
+]
+]
+}
+},
+"1099-MISC": {
+"form": "f1099msc",
+"page": [
+612.0,
+792.0
+],
+"lines": [
+[
+"CORRECTED (if checked)",
+259.2,
+24.1,
+374.0,
+35.8
+],
+[
+"1 Rents",
+301.2,
+37.2,
+329.1,
+45.5
+],
+[
+"PAYER\u2019S name",
+54.4,
+37.3,
+102.9,
+45.5
+],
+[
+"Street address",
+54.4,
+73.3,
+100.3,
+81.5
+],
+[
+"Room or suite no.",
+212.8,
+73.3,
+268.6,
+81.5
+],
+[
+"City or town",
+54.4,
+97.3,
+92.4,
+105.5
+],
+[
+"Telephone number",
+212.8,
+97.3,
+271.5,
+105.5
+],
+[
+"2 Royalties",
+301.2,
+73.2,
+339.6,
+81.5
+],
+[
+"OMB No. 1545-0115",
+399.5,
+37.3,
+464.5,
+45.5
+],
+[
+"Form 1099-MISC",
+397.8,
+54.6,
+466.2,
+66.6
+],
+[
+"(Rev. December 2026)",
+397.9,
+72.9,
+466.1,
+81.1
+],
+[
+"Miscellaneous",
+493.8,
+55.7,
+576.0,
+70.0
+],
+[
+"Information",
+509.8,
+70.1,
+576.0,
+84.4
+],
+[
+"For calendar year",
+406.0,
+85.2,
+458.0,
+93.5
+],
+[
+"3 Other income",
+301.2,
+109.2,
+353.3,
+117.5
+],
+[
+"State or province",
+54.4,
+121.3,
+108.1,
+129.5
+],
+[
+"Country",
+176.8,
+121.3,
+201.7,
+129.5
+],
+[
+"ZIP or foreign postal code",
+212.8,
+121.3,
+290.8,
+129.5
+],
+[
+"PAYER\u2019S TIN",
+54.4,
+145.3,
+96.4,
+153.5
+],
+[
+"RECIPIENT\u2019S TIN",
+176.8,
+145.3,
+231.8,
+153.5
+],
+[
+"RECIPIENT\u2019S name",
+54.4,
+175.3,
+115.8,
+183.5
+],
+[
+"Street address",
+54.4,
+211.3,
+100.3,
+219.5
+],
+[
+"Apt. no.",
+248.8,
+211.3,
+273.4,
+219.5
+],
+[
+"City or town",
+54.4,
+241.3,
+92.4,
+249.5
+],
+[
+"5 Fishing boat proceeds",
+301.2,
+145.2,
+380.8,
+153.5
+],
+[
+"6 Medical and health care",
+402.0,
+145.2,
+486.7,
+153.5
+],
+[
+"payments",
+411.5,
+152.8,
+442.2,
+161.0
+],
+[
+"7 Payer made direct sales",
+301.2,
+175.2,
+386.1,
+183.5
+],
+[
+"totaling $5,000 or more of",
+310.7,
+183.3,
+391.6,
+191.5
+],
+[
+"consumer products to",
+310.7,
+191.3,
+379.9,
+199.5
+],
+[
+"recipient for resale",
+310.7,
+199.3,
+368.6,
+207.5
+],
+[
+"8 Substitute payments in",
+402.0,
+175.2,
+481.5,
+183.5
+],
+[
+"lieu of dividends or interest",
+411.5,
+182.8,
+493.4,
+191.0
+],
+[
+"9 Crop insurance proceeds",
+301.2,
+211.2,
+390.1,
+219.5
+],
+[
+"Country",
+176.8,
+265.3,
+201.7,
+273.5
+],
+[
+"10 Gross proceeds paid to",
+398.0,
+211.2,
+485.4,
+219.5
+],
+[
+"an attorney",
+411.5,
+218.8,
+446.8,
+227.0
+],
+[
+"11 Fish purchased for resale",
+297.2,
+241.2,
+389.9,
+249.5
+],
+[
+"12 Section 409A deferrals",
+398.0,
+241.2,
+482.7,
+249.5
+],
+[
+"State or province",
+54.4,
+265.3,
+108.1,
+273.5
+],
+[
+"ZIP or foreign postal code 13a Cash tips",
+212.8,
+265.2,
+340.5,
+273.5
+],
+[
+"13b TTOC",
+398.0,
+265.2,
+430.4,
+273.5
+],
+[
+"FATCA filing",
+250.6,
+289.3,
+289.4,
+297.5
+],
+[
+"requirement",
+251.2,
+297.7,
+288.8,
+305.9
+],
+[
+"Account number (see instructions)",
+54.4,
+325.3,
+161.2,
+333.5
+],
+[
+"14 Overtime compensation",
+297.2,
+289.2,
+385.6,
+297.5
+],
+[
+"Form 1099-MISC (Rev. 12-2026)",
+50.4,
+359.4,
+169.3,
+371.3
+],
+[
+"(keep for your records)",
+186.4,
+362.1,
+267.2,
+371.4
+],
+[
+"15 Nonqualified deferred",
+398.0,
+289.2,
+479.3,
+297.5
+],
+[
+"compensation",
+411.5,
+296.8,
+456.0,
+305.0
+],
+[
+"16 State tax withheld",
+297.2,
+325.2,
+367.1,
+333.5
+],
+[
+"17 State/Payer\u2019s state no.",
+398.0,
+325.2,
+482.9,
+333.5
+],
+[
+"www.irs.gov/Form1099MISC",
+296.8,
+362.8,
+387.2,
+371.0
+],
+[
+"Copy B",
+541.4,
+107.4,
+576.0,
+119.3
+],
+[
+"4 Federal income tax",
+402.0,
+109.2,
+471.5,
+117.5
+],
+[
+"withheld",
+411.5,
+116.8,
+437.8,
+125.0
+],
+[
+"For Recipient",
+518.5,
+121.7,
+576.0,
+132.4
+],
+[
+"This is important tax",
+503.4,
+187.9,
+576.0,
+197.2
+],
+[
+"information and is",
+512.0,
+196.9,
+576.0,
+206.2
+],
+[
+"being furnished to",
+511.4,
+205.9,
+576.0,
+215.2
+],
+[
+"the IRS. If you are",
+512.1,
+214.9,
+576.0,
+224.2
+],
+[
+"required to file a",
+518.1,
+223.9,
+576.0,
+233.2
+],
+[
+"return, a negligence",
+505.2,
+232.9,
+576.0,
+242.2
+],
+[
+"penalty or other",
+519.7,
+241.9,
+576.0,
+251.2
+],
+[
+"sanction may be",
+517.0,
+250.9,
+576.0,
+260.2
+],
+[
+"imposed on you if",
+512.1,
+259.9,
+576.0,
+269.2
+],
+[
+"this income is",
+526.8,
+268.9,
+576.0,
+278.2
+],
+[
+"taxable and the IRS",
+505.8,
+277.9,
+576.0,
+287.2
+],
+[
+"determines that it",
+513.6,
+286.9,
+576.0,
+296.2
+],
+[
+"has not been",
+529.5,
+295.9,
+576.0,
+305.2
+],
+[
+"reported.",
+543.3,
+304.9,
+576.0,
+314.2
+],
+[
+"18 State income",
+498.8,
+325.2,
+553.8,
+333.5
+],
+[
+"Department of the Treasury - Internal Revenue Service",
+405.9,
+362.8,
+576.0,
+371.0
+]
+],
+"fields": {
+"payer_name": [
+[
+[
+52.4,
+48.0,
+294.2,
+72.0
+]
+]
+],
+"payer_tin": [
+[
+[
+52.4,
+156.0,
+171.8,
+174.0
+]
+]
+],
+"recipient_tin": [
+[
+[
+173.8,
+156.0,
+294.2,
+174.0
+]
+]
+],
+"recipient_name": [
+[
+[
+52.4,
+186.0,
+294.2,
+210.0
+]
+]
+],
+"rents": [
+[
+[
+309.6,
+60.0,
+394.0,
+72.0
+]
+]
+],
+"other_income": [
+[
+[
+309.6,
+132.0,
+394.0,
+144.0
+]
+]
+],
+"fed_withheld": [
+[
+[
+410.4,
+132.0,
+494.8,
+144.0
+]
+]
+]
+}
+},
+"1099-INT": {
+"form": "f1099int",
+"page": [
+612.0,
+792.0
+],
+"lines": [
+[
+"CORRECTED (if checked)",
+259.2,
+22.6,
+374.0,
+34.3
+],
+[
+"PAYER\u2019S name, street address, city or town, state or province, country, ZIP",
+54.4,
+37.3,
+290.7,
+45.5
+],
+[
+"or foreign postal code, and telephone no.",
+54.4,
+45.3,
+183.5,
+53.5
+],
+[
+"OMB No. 1545-0112",
+413.9,
+36.9,
+478.9,
+45.1
+],
+[
+"Payer\u2019s RTN (optional)",
+301.2,
+37.3,
+371.1,
+45.5
+],
+[
+"1099-INT",
+429.9,
+51.9,
+481.2,
+66.2
+],
+[
+"Interest",
+524.7,
+52.9,
+576.0,
+69.6
+],
+[
+"Income",
+526.3,
+69.7,
+576.0,
+86.4
+],
+[
+"(Rev. January 2024)",
+415.5,
+72.9,
+477.3,
+81.1
+],
+[
+"1 Interest income",
+301.2,
+73.2,
+355.4,
+81.5
+],
+[
+"For calendar year",
+415.2,
+86.1,
+477.6,
+95.4
+],
+[
+"2 Early withdrawal penalty",
+301.2,
+109.2,
+383.0,
+117.5
+],
+[
+"PAYER\u2019S TIN",
+54.4,
+133.3,
+96.4,
+141.5
+],
+[
+"Copy B",
+541.4,
+112.5,
+576.0,
+124.4
+],
+[
+"RECIPIENT\u2019S TIN",
+176.8,
+133.3,
+231.8,
+141.5
+],
+[
+"For Recipient",
+518.5,
+137.6,
+576.0,
+148.3
+],
+[
+"3 Interest on U.S. Savings Bonds and Treasury obligations",
+301.2,
+145.2,
+483.7,
+153.5
+],
+[
+"This is important tax",
+503.4,
+180.4,
+576.0,
+189.7
+],
+[
+"information and is",
+512.0,
+189.4,
+576.0,
+198.7
+],
+[
+"being furnished to the",
+497.9,
+198.4,
+576.0,
+207.7
+],
+[
+"7 Foreign country or U.S. territory",
+400.0,
+205.2,
+496.0,
+213.5
+],
+[
+"IRS. If you are",
+525.6,
+207.4,
+576.0,
+216.7
+],
+[
+"required to file a",
+518.1,
+216.4,
+576.0,
+225.7
+],
+[
+"return, a negligence",
+505.2,
+225.4,
+576.0,
+234.7
+],
+[
+"9 Specified private activity bond",
+400.0,
+229.2,
+493.0,
+237.5
+],
+[
+"penalty or other",
+519.7,
+234.4,
+576.0,
+243.7
+],
+[
+"interest",
+408.0,
+237.3,
+428.9,
+245.5
+],
+[
+"sanction may be",
+517.0,
+243.4,
+576.0,
+252.7
+],
+[
+"imposed on you if",
+512.1,
+252.4,
+576.0,
+261.7
+],
+[
+"this income is",
+526.8,
+261.4,
+576.0,
+270.7
+],
+[
+"11 Bond premium",
+398.0,
+265.2,
+454.2,
+273.5
+],
+[
+"taxable and the IRS",
+505.8,
+270.4,
+576.0,
+279.7
+],
+[
+"determines that it has",
+498.6,
+279.4,
+576.0,
+288.7
+],
+[
+"not been reported.",
+509.5,
+288.4,
+576.0,
+297.7
+],
+[
+"4 Federal income tax withheld 5 Investment expenses",
+301.2,
+181.2,
+472.2,
+189.5
+],
+[
+"RECIPIENT\u2019S name",
+54.4,
+181.3,
+115.8,
+189.5
+],
+[
+"6 Foreign tax paid",
+301.2,
+205.2,
+357.7,
+213.5
+],
+[
+"Street address (including apt. no.)",
+54.4,
+217.3,
+159.9,
+225.5
+],
+[
+"8 Tax-exempt interest",
+301.2,
+229.2,
+369.8,
+237.5
+],
+[
+"City or town, state or province, country, and ZIP or foreign postal code",
+54.4,
+253.3,
+275.3,
+261.5
+],
+[
+"10 Market discount",
+297.2,
+265.2,
+357.6,
+273.5
+],
+[
+"FATCA filing $",
+254.2,
+287.6,
+302.4,
+299.3
+],
+[
+"requirement",
+254.8,
+297.7,
+292.4,
+305.9
+],
+[
+"12 Bond premium on Treasury obligations 13 Bond premium on tax-exempt bond",
+297.2,
+301.2,
+495.2,
+309.5
+],
+[
+"Account number (see instructions)",
+54.4,
+325.3,
+161.2,
+333.5
+],
+[
+"Form 1099-INT (Rev. 1-2024)",
+50.4,
+359.4,
+156.0,
+371.3
+],
+[
+"(keep for your records)",
+181.3,
+360.9,
+272.3,
+371.4
+],
+[
+"14 Tax-exempt and tax credit",
+297.2,
+325.2,
+389.5,
+333.5
+],
+[
+"bond CUSIP no.",
+308.2,
+333.3,
+359.1,
+341.5
+],
+[
+"15 State 16 State identification no. 17 State tax withheld",
+398.0,
+325.2,
+566.8,
+333.5
+],
+[
+"www.irs.gov/Form1099INT",
+296.5,
+363.3,
+380.3,
+371.5
+],
+[
+"Department of the Treasury - Internal Revenue Service",
+405.9,
+363.3,
+576.0,
+371.5
+]
+],
+"fields": {
+"payer_name": [
+[
+[
+52.4,
+56.0,
+294.2,
+132.0
+]
+]
+],
+"payer_tin": [
+[
+[
+52.4,
+142.0,
+171.8,
+180.0
+]
+]
+],
+"recipient_tin": [
+[
+[
+173.8,
+142.0,
+294.2,
+180.0
+]
+]
+],
+"recipient_name": [
+[
+[
+52.4,
+190.0,
+294.2,
+216.0
+]
+]
+],
+"interest": [
+[
+[
+302.4,
+96.0,
+395.0,
+108.0
+]
+]
+],
+"savings_bond_interest": [
+[
+[
+302.4,
+168.0,
+495.8,
+180.0
+]
+]
+],
+"fed_withheld": [
+[
+[
+302.4,
+192.0,
+395.0,
+204.0
+]
+]
+]
+}
+},
+"1099-DIV": {
+"form": "f1099div",
+"page": [
+612.0,
+792.0
+],
+"lines": [
+[
+"CORRECTED (if checked)",
+258.0,
+23.6,
+372.8,
+35.3
+],
+[
+"PAYER\u2019S name, street address, city or town, state or province, country, ZIP",
+54.4,
+38.3,
+290.7,
+46.5
+],
+[
+"or foreign postal code, and telephone no.",
+54.4,
+46.3,
+183.5,
+54.5
+],
+[
+"1a Total ordinary dividends",
+299.2,
+37.2,
+386.2,
+45.5
+],
+[
+"OMB No. 1545-0110",
+399.5,
+36.9,
+464.5,
+45.1
+],
+[
+"1b Qualified dividends",
+299.2,
+73.2,
+371.0,
+81.5
+],
+[
+"1099-DIV",
+415.9,
+50.9,
+465.9,
+65.2
+],
+[
+"(Rev. January 2024)",
+401.1,
+72.9,
+462.9,
+81.1
+],
+[
+"Dividends and",
+494.9,
+55.9,
+576.0,
+70.2
+],
+[
+"Distributions",
+502.9,
+68.9,
+576.0,
+83.2
+],
+[
+"For calendar year",
+404.7,
+86.3,
+459.3,
+94.5
+],
+[
+"PAYER\u2019S TIN",
+54.4,
+132.3,
+96.4,
+140.5
+],
+[
+"RECIPIENT\u2019S TIN",
+176.8,
+132.3,
+231.8,
+140.5
+],
+[
+"2a Total capital gain distr.",
+299.2,
+109.2,
+382.0,
+117.5
+],
+[
+"2b Unrecap. Sec. 1250 gain",
+400.0,
+109.2,
+489.3,
+117.5
+],
+[
+"2c Section 1202 gain",
+299.2,
+133.2,
+367.4,
+141.5
+],
+[
+"2d Collectibles (28%) gain",
+400.0,
+133.2,
+484.0,
+141.5
+],
+[
+"2e Section 897 ordinary dividends",
+299.2,
+157.2,
+392.7,
+165.5
+],
+[
+"2f Section 897 capital gain",
+400.0,
+157.2,
+485.3,
+165.5
+],
+[
+"RECIPIENT\u2019S name",
+54.4,
+180.3,
+115.8,
+188.5
+],
+[
+"Nondividend distributions",
+310.9,
+181.3,
+391.0,
+189.5
+],
+[
+"City or town, state or province, country, and ZIP or foreign postal code",
+54.4,
+252.3,
+275.3,
+260.5
+],
+[
+"Federal income tax withheld",
+411.7,
+181.2,
+495.4,
+189.5
+],
+[
+"Section 199A dividends",
+310.9,
+205.3,
+384.9,
+213.5
+],
+[
+"Foreign tax paid",
+310.9,
+229.3,
+361.6,
+237.5
+],
+[
+"Investment expenses",
+411.7,
+205.3,
+478.1,
+213.5
+],
+[
+"Foreign country or U.S. possession",
+411.7,
+229.3,
+495.4,
+237.5
+],
+[
+"Cash liquidation distributions 10 Noncash liquidation distributions",
+310.9,
+265.2,
+495.7,
+273.5
+],
+[
+"11 FATCA filing 12 Exempt-interest dividends",
+242.4,
+289.2,
+393.0,
+297.5
+],
+[
+"requirement",
+254.3,
+297.7,
+292.0,
+305.9
+],
+[
+"Account number (see instructions)",
+54.4,
+324.3,
+161.2,
+332.5
+],
+[
+"Street address (including apt. no.)",
+54.4,
+216.3,
+159.9,
+224.5
+],
+[
+"Copy B",
+541.4,
+110.4,
+576.0,
+122.3
+],
+[
+"For Recipient",
+518.5,
+124.9,
+576.0,
+135.6
+],
+[
+"13 Specified private activity",
+400.0,
+289.2,
+488.2,
+297.5
+],
+[
+"bond interest dividends",
+412.0,
+297.7,
+485.5,
+305.9
+],
+[
+"This is important tax",
+512.5,
+188.3,
+576.0,
+196.5
+],
+[
+"information and is",
+520.0,
+196.3,
+576.0,
+204.5
+],
+[
+"being furnished to",
+519.5,
+204.3,
+576.0,
+212.5
+],
+[
+"the IRS. If you are",
+520.1,
+212.3,
+576.0,
+220.5
+],
+[
+"required to file a",
+525.3,
+220.3,
+576.0,
+228.5
+],
+[
+"return, a negligence",
+514.0,
+228.3,
+576.0,
+236.5
+],
+[
+"penalty or other",
+526.7,
+236.3,
+576.0,
+244.5
+],
+[
+"sanction may be",
+524.4,
+244.3,
+576.0,
+252.5
+],
+[
+"imposed on you if",
+520.1,
+252.3,
+576.0,
+260.5
+],
+[
+"this income is taxable",
+508.2,
+260.3,
+576.0,
+268.5
+],
+[
+"and the IRS",
+539.3,
+268.3,
+576.0,
+276.5
+],
+[
+"determines that it has",
+508.3,
+276.3,
+576.0,
+284.5
+],
+[
+"not been reported.",
+517.8,
+284.3,
+576.0,
+292.5
+],
+[
+"14 State",
+299.2,
+325.2,
+327.3,
+333.5
+],
+[
+"15 State identification no. 16 State tax withheld",
+335.2,
+325.2,
+467.9,
+333.5
+],
+[
+"Form 1099-DIV (Rev. 1-2024)",
+50.4,
+359.4,
+156.2,
+371.3
+],
+[
+"(keep for your records)",
+181.3,
+360.9,
+272.3,
+371.4
+],
+[
+"www.irs.gov/Form1099DIV",
+307.2,
+363.3,
+391.2,
+371.5
+],
+[
+"Department of the Treasury - Internal Revenue Service",
+405.9,
+363.3,
+576.0,
+371.5
+]
+],
+"fields": {
+"payer_name": [
+[
+[
+52.4,
+56.0,
+294.4,
+132.0
+]
+]
+],
+"payer_tin": [
+[
+[
+50.4,
+142.0,
+172.8,
+180.0
+]
+]
+],
+"recipient_tin": [
+[
+[
+172.8,
+142.0,
+295.2,
+180.0
+]
+]
+],
+"recipient_name": [
+[
+[
+52.4,
+190.0,
+294.4,
+216.0
+]
+]
+],
+"ordinary_div": [
+[
+[
+305.2,
+60.0,
+395.0,
+72.0
+]
+]
+],
+"qualified_div": [
+[
+[
+305.2,
+96.0,
+395.0,
+108.0
+]
+]
+],
+"cap_gain_dist": [
+[
+[
+305.2,
+120.0,
+395.0,
+132.0
+]
+]
+],
+"fed_withheld": [
+[
+[
+406.0,
+192.0,
+495.8,
+204.0
+]
+]
+]
+}
+},
+"1099-B": {
+"form": "f1099b",
+"page": [
+612.0,
+792.0
+],
+"lines": [
+[
+"CORRECTED (if checked)",
+259.2,
+22.6,
+374.0,
+34.3
+],
+[
+"PAYER\u2019S name",
+54.4,
+37.3,
+102.9,
+45.5
+],
+[
+"Applicable checkbox on Form 8949",
+300.2,
+37.3,
+410.9,
+45.5
+],
+[
+"OMB No. 1545-0715",
+428.3,
+36.9,
+493.3,
+45.1
+],
+[
+"Street address",
+54.4,
+73.3,
+100.3,
+81.5
+],
+[
+"Form 1099-B",
+435.0,
+71.4,
+486.6,
+83.3
+],
+[
+"Room/suite no.",
+212.8,
+73.3,
+260.6,
+81.5
+],
+[
+"Proceeds From",
+506.5,
+37.5,
+576.0,
+48.9
+],
+[
+"Broker and",
+525.7,
+47.5,
+576.0,
+58.9
+],
+[
+"Barter Exchange",
+500.3,
+57.5,
+576.0,
+68.9
+],
+[
+"Transactions",
+517.1,
+67.5,
+576.0,
+78.9
+],
+[
+"1a Description of property (Example: 100 sh. XYZ Co.)",
+300.2,
+85.3,
+469.4,
+93.6
+],
+[
+"City/town",
+54.4,
+97.3,
+84.5,
+105.5
+],
+[
+"Telephone number",
+212.8,
+97.3,
+271.5,
+105.5
+],
+[
+"State/province",
+54.4,
+121.3,
+98.8,
+129.5
+],
+[
+"Country",
+176.8,
+121.3,
+201.7,
+129.5
+],
+[
+"PAYER\u2019S TIN",
+54.4,
+145.3,
+96.4,
+153.5
+],
+[
+"RECIPIENT\u2019S TIN",
+176.8,
+145.3,
+231.8,
+153.5
+],
+[
+"1b Date acquired",
+300.2,
+109.2,
+354.3,
+117.5
+],
+[
+"1c Date sold or disposed",
+401.0,
+109.2,
+479.7,
+117.5
+],
+[
+"1d Proceeds",
+300.2,
+133.2,
+340.1,
+141.5
+],
+[
+"1e Cost or other basis",
+401.0,
+133.2,
+470.5,
+141.5
+],
+[
+"1f Accrued market discount",
+300.2,
+157.2,
+389.0,
+165.5
+],
+[
+"1g Wash sale loss disallowed",
+401.0,
+157.2,
+493.0,
+165.5
+],
+[
+"ZIP/foreign code",
+212.8,
+121.3,
+262.9,
+129.5
+],
+[
+"RECIPIENT\u2019S name",
+54.4,
+169.3,
+115.8,
+177.5
+],
+[
+"This is important tax",
+498.9,
+180.0,
+576.0,
+189.9
+],
+[
+"information and is",
+508.0,
+189.5,
+576.0,
+199.4
+],
+[
+"being furnished to",
+507.4,
+199.0,
+576.0,
+208.9
+],
+[
+"Ordinary",
+309.6,
+206.3,
+336.4,
+214.5
+],
+[
+"the IRS. If you are",
+508.2,
+208.5,
+576.0,
+218.4
+],
+[
+"4 Federal income tax withheld 5 If checked, noncovered",
+300.2,
+217.2,
+482.3,
+225.5
+],
+[
+"required to file a",
+514.5,
+218.0,
+576.0,
+227.9
+],
+[
+"security",
+409.0,
+225.3,
+433.5,
+233.5
+],
+[
+"return, a negligence",
+500.8,
+227.5,
+576.0,
+237.4
+],
+[
+"penalty or other",
+516.2,
+237.0,
+576.0,
+246.9
+],
+[
+"6 Reported to IRS:",
+300.2,
+241.2,
+360.4,
+249.5
+],
+[
+"7 If checked, loss is not",
+401.0,
+241.2,
+476.9,
+249.5
+],
+[
+"sanction may be",
+513.3,
+246.5,
+576.0,
+256.4
+],
+[
+"allowed based on",
+409.0,
+249.3,
+464.2,
+257.5
+],
+[
+"Gross proceeds",
+309.6,
+254.3,
+359.6,
+262.5
+],
+[
+"amount in 1d",
+409.0,
+257.3,
+450.1,
+265.5
+],
+[
+"imposed on you if",
+508.1,
+256.0,
+576.0,
+265.9
+],
+[
+"Net proceeds",
+309.6,
+266.3,
+352.0,
+274.5
+],
+[
+"this income is",
+523.7,
+265.5,
+576.0,
+275.4
+],
+[
+"8 Profit or (loss) realized in",
+300.2,
+277.2,
+384.7,
+285.5
+],
+[
+"9 Unrealized profit or (loss) on taxable and the IRS",
+401.0,
+275.0,
+576.0,
+285.5
+],
+[
+"2027 on closed contracts",
+308.2,
+284.3,
+387.7,
+292.5
+],
+[
+"open contracts\u201412/31/2026",
+409.0,
+284.3,
+493.6,
+292.5
+],
+[
+"determines that it",
+509.7,
+284.5,
+576.0,
+294.4
+],
+[
+"has not been",
+526.6,
+294.0,
+576.0,
+303.9
+],
+[
+"reported. Explore",
+510.0,
+303.5,
+576.0,
+313.4
+],
+[
+"10 Unrealized profit or (loss) on 11 Aggregate profit or (loss)",
+297.2,
+307.2,
+486.8,
+315.5
+],
+[
+"open contracts\u201412/31/2027",
+309.2,
+314.3,
+392.0,
+322.5
+],
+[
+"on contracts",
+410.0,
+314.3,
+449.3,
+322.5
+],
+[
+"options to file for",
+511.9,
+313.0,
+576.0,
+322.9
+],
+[
+"free at www.irs.gov/",
+500.0,
+322.5,
+576.0,
+332.4
+],
+[
+"FFForm.",
+544.0,
+332.0,
+576.0,
+341.9
+],
+[
+"12 If checked, basis reported 13 Bartering",
+297.2,
+337.2,
+438.3,
+345.5
+],
+[
+"2 Short-term gain or loss",
+300.2,
+181.2,
+378.7,
+190.5
+],
+[
+"3 If checked, proceeds from:",
+401.0,
+181.2,
+492.9,
+189.5
+],
+[
+"Long-term gain or loss",
+309.6,
+194.3,
+380.4,
+202.5
+],
+[
+"Street address",
+54.4,
+205.3,
+100.3,
+213.5
+],
+[
+"Apt. no.",
+248.8,
+205.3,
+273.4,
+213.5
+],
+[
+"City/town",
+54.4,
+229.3,
+84.5,
+237.5
+],
+[
+"State/province",
+54.4,
+253.3,
+98.8,
+261.5
+],
+[
+"Country",
+176.8,
+253.3,
+201.7,
+261.5
+],
+[
+"ZIP/foreign code",
+212.8,
+253.3,
+262.9,
+261.5
+],
+[
+"Account number (see instructions)",
+54.4,
+277.3,
+161.2,
+285.5
+],
+[
+"CUSIP number",
+54.4,
+301.3,
+101.3,
+309.5
+],
+[
+"14 State name",
+52.4,
+325.2,
+99.9,
+333.5
+],
+[
+"Form 1099-B",
+50.4,
+360.4,
+102.0,
+372.3
+],
+[
+"FATCA filing",
+228.2,
+301.3,
+267.0,
+309.5
+],
+[
+"requirement",
+228.2,
+308.3,
+265.8,
+316.5
+],
+[
+"15 State identification no. 16 State tax withheld",
+131.6,
+325.2,
+278.7,
+333.5
+],
+[
+"(Keep for your records)",
+182.7,
+360.6,
+285.3,
+372.3
+],
+[
+"Copy B",
+541.4,
+131.4,
+576.0,
+143.3
+],
+[
+"For Recipient",
+518.5,
+145.7,
+576.0,
+156.4
+],
+[
+"to IRS",
+309.2,
+344.3,
+328.5,
+352.5
+],
+[
+"www.irs.gov/Form1099B",
+310.3,
+363.3,
+388.1,
+371.5
+],
+[
+"Collectibles",
+410.4,
+194.3,
+446.8,
+202.5
+],
+[
+"Department of the Treasury - Internal Revenue Service",
+405.9,
+363.3,
+576.0,
+371.5
+]
+],
+"fields": {
+"payer_name": [
+[
+[
+52.4,
+46.0,
+294.4,
+72.0
+]
+]
+],
+"payer_tin": [
+[
+[
+52.4,
+154.0,
+172.1,
+168.0
+]
+]
+],
+"recipient_tin": [
+[
+[
+173.8,
+154.0,
+294.4,
+168.0
+]
+]
+],
+"recipient_name": [
+[
+[
+52.4,
+178.0,
+294.4,
+204.0
+]
+]
+],
+"proceeds": [
+[
+[
+309.6,
+144.0,
+395.0,
+156.0
+]
+]
+],
+"cost_basis": [
+[
+[
+410.4,
+144.0,
+495.8,
+156.0
+]
+]
+],
+"fed_withheld": [
+[
+[
+309.6,
+228.0,
+395.0,
+240.0
+]
+]
+]
+}
+},
+"1098": {
+"form": "f1098",
+"page": [
+612.0,
+792.0
+],
+"lines": [
+[
+"CORRECTED (if checked)",
+259.2,
+23.6,
+374.0,
+35.3
+],
+[
+"RECIPIENT\u2019S/LENDER\u2019S name, street address, city or town, state or",
+54.4,
+37.3,
+268.8,
+45.5
+],
+[
+"province, country, ZIP or foreign postal code, and telephone no.",
+54.4,
+45.3,
+254.5,
+53.5
+],
+[
+"*Caution: The amount shown may OMB No. 1545-1380",
+298.2,
+36.5,
+464.5,
+45.1
+],
+[
+"not be fully deductible by you.",
+298.2,
+44.3,
+379.4,
+52.3
+],
+[
+"Limits based on the loan amount",
+298.2,
+51.8,
+387.2,
+59.8
+],
+[
+"and the cost and value of the",
+298.2,
+59.2,
+377.3,
+67.3
+],
+[
+"secured property may apply. Also,",
+298.2,
+66.7,
+391.3,
+74.8
+],
+[
+"(Rev. April 2025)",
+406.9,
+72.9,
+457.1,
+81.1
+],
+[
+"you may only deduct interest to the",
+298.2,
+74.2,
+393.7,
+82.3
+],
+[
+"extent it was incurred by you,",
+298.2,
+81.7,
+378.0,
+89.8
+],
+[
+"For calendar year",
+404.7,
+85.3,
+459.3,
+93.5
+],
+[
+"actually paid by you, and not",
+298.2,
+89.2,
+376.3,
+97.3
+],
+[
+"reimbursed by another person.",
+298.2,
+96.7,
+382.1,
+104.8
+],
+[
+"1 Mortgage interest received from payer(s)/borrower(s)*",
+299.2,
+109.2,
+472.0,
+117.5
+],
+[
+"RECIPIENT\u2019S/LENDER\u2019S TIN",
+54.4,
+133.3,
+145.4,
+141.5
+],
+[
+"PAYER\u2019S/BORROWER\u2019S TIN",
+176.8,
+133.3,
+268.2,
+141.5
+],
+[
+"2 Outstanding mortgage",
+299.2,
+133.2,
+375.5,
+141.5
+],
+[
+"principal",
+299.2,
+140.3,
+325.9,
+148.5
+],
+[
+"3 Mortgage origination date",
+400.0,
+133.2,
+486.6,
+141.5
+],
+[
+"PAYER\u2019S/BORROWER\u2019S name",
+54.4,
+181.3,
+152.3,
+189.5
+],
+[
+"4 Refund of overpaid",
+299.2,
+163.2,
+364.8,
+171.5
+],
+[
+"interest",
+299.2,
+170.3,
+322.4,
+178.5
+],
+[
+"5 Mortgage insurance",
+400.0,
+163.2,
+468.3,
+171.5
+],
+[
+"premiums",
+400.0,
+170.3,
+431.1,
+178.5
+],
+[
+"6 Points paid on purchase of principal residence",
+299.2,
+193.2,
+450.2,
+201.5
+],
+[
+"Street address (including apt. no.)",
+54.4,
+217.3,
+159.9,
+225.5
+],
+[
+"If address of property securing mortgage is the same",
+318.7,
+217.3,
+484.5,
+225.5
+],
+[
+"as PAYER\u2019S/BORROWER\u2019S address, the box is checked, or",
+299.2,
+226.3,
+487.4,
+234.5
+],
+[
+"the address or description is entered in box 8.",
+299.2,
+235.3,
+443.0,
+243.5
+],
+[
+"City or town, state or province, country, and ZIP or foreign postal code",
+54.4,
+253.3,
+275.3,
+261.5
+],
+[
+"8 Address or description of property securing mortgage",
+299.2,
+253.2,
+473.2,
+261.5
+],
+[
+"9 Number of properties securing the",
+54.4,
+289.2,
+167.6,
+297.5
+],
+[
+"mortgage",
+54.4,
+297.3,
+84.5,
+305.5
+],
+[
+"10 Other",
+176.8,
+289.2,
+204.0,
+297.5
+],
+[
+"Copy B",
+541.4,
+110.4,
+576.0,
+122.3
+],
+[
+"For Payer/",
+531.3,
+123.7,
+576.0,
+134.4
+],
+[
+"Borrower",
+535.7,
+132.7,
+576.0,
+143.4
+],
+[
+"The information in boxes 1",
+501.9,
+142.1,
+576.0,
+151.4
+],
+[
+"through 9 and 11 is",
+522.0,
+150.6,
+576.0,
+159.9
+],
+[
+"important tax information",
+505.7,
+159.1,
+576.0,
+168.4
+],
+[
+"and is being furnished to",
+507.1,
+167.6,
+576.0,
+176.9
+],
+[
+"the IRS. If you are required",
+501.3,
+176.1,
+576.0,
+185.4
+],
+[
+"to file a return, a negligence",
+498.7,
+184.6,
+576.0,
+193.9
+],
+[
+"penalty or other sanction",
+506.7,
+193.1,
+576.0,
+202.4
+],
+[
+"may be imposed on you if",
+503.9,
+201.6,
+576.0,
+210.9
+],
+[
+"the IRS determines",
+522.7,
+210.1,
+576.0,
+219.4
+],
+[
+"that an underpayment of",
+507.4,
+218.6,
+576.0,
+227.9
+],
+[
+"tax results because you",
+509.9,
+227.1,
+576.0,
+236.4
+],
+[
+"overstated a deduction for",
+502.4,
+235.6,
+576.0,
+244.9
+],
+[
+"this mortgage interest or for",
+498.5,
+244.0,
+576.0,
+253.4
+],
+[
+"these points, reported in",
+507.9,
+252.5,
+576.0,
+261.9
+],
+[
+"boxes 1 and 6; or because",
+501.8,
+261.0,
+576.0,
+270.4
+],
+[
+"you didn\u2019t report the refund",
+499.5,
+269.5,
+576.0,
+278.9
+],
+[
+"of interest (box 4); or",
+518.3,
+278.0,
+576.0,
+287.4
+],
+[
+"because you claimed a",
+511.7,
+286.5,
+576.0,
+295.9
+],
+[
+"nondeductible item.",
+520.6,
+295.0,
+576.0,
+304.4
+],
+[
+"11 Mortgage",
+500.8,
+313.2,
+540.7,
+321.5
+],
+[
+"acquisition date",
+500.8,
+321.3,
+550.5,
+329.5
+],
+[
+"Account number (see instructions)",
+54.4,
+325.3,
+161.2,
+333.5
+],
+[
+"Form 1098 (Rev. 4-2025)",
+50.4,
+359.4,
+134.6,
+371.3
+],
+[
+"Mortgage",
+520.5,
+48.5,
+576.0,
+62.8
+],
+[
+"Interest",
+532.0,
+62.9,
+576.0,
+77.2
+],
+[
+"Statement",
+516.9,
+77.3,
+576.0,
+91.6
+],
+[
+"(Keep for your records)",
+194.5,
+363.3,
+266.3,
+371.5
+],
+[
+"www.irs.gov/Form1098",
+316.8,
+363.3,
+389.8,
+371.5
+],
+[
+"Department of the Treasury - Internal Revenue Service",
+405.9,
+363.3,
+576.0,
+371.5
+]
+],
+"fields": {
+"lender_name": [
+[
+[
+52.4,
+60.0,
+294.4,
+132.0
+]
+]
+],
+"lender_tin": [
+[
+[
+50.4,
+144.0,
+172.8,
+180.0
+]
+]
+],
+"borrower_tin": [
+[
+[
+172.8,
+144.0,
+295.2,
+180.0
+]
+]
+],
+"borrower_name": [
+[
+[
+52.4,
+192.0,
+294.4,
+216.0
+]
+]
+],
+"mortgage_interest": [
+[
+[
+309.6,
+120.0,
+495.8,
+132.0
+]
+]
+],
+"outstanding_principal": [
+[
+[
+309.6,
+150.0,
+395.0,
+162.0
+]
+]
+],
+"mortgage_insurance": [
+[
+[
+410.4,
+180.0,
+495.8,
+192.0
+]
+]
+],
+"points_paid": [
+[
+[
+309.6,
+204.0,
+495.8,
+216.0
+]
+]
+]
+}
+},
+"K-1": {
+"form": "f1065sk1",
+"page": [
+612.0,
+792.0
+],
+"lines": [
+[
+"651123",
+524.2,
+23.5,
+576.0,
+36.2
+],
+[
+"Final K-1",
+336.0,
+39.3,
+364.0,
+47.5
+],
+[
+"Schedule K-1",
+36.0,
+46.5,
+99.9,
+58.4
+],
+[
+"(Form 1065)",
+36.0,
+58.5,
+91.9,
+70.4
+],
+[
+"Department of the Treasury",
+36.0,
+71.9,
+121.8,
+80.0
+],
+[
+"Internal Revenue Service",
+36.0,
+79.9,
+113.7,
+88.0
+],
+[
+"Self-employment earnings (loss)",
+471.0,
+73.3,
+571.2,
+81.5
+],
+[
+"Credits",
+471.0,
+121.3,
+493.6,
+129.5
+],
+[
+"Part III Partner\u2019s Share of Current Year Income,",
+319.1,
+46.9,
+551.3,
+59.3
+],
+[
+"Deductions, Credits, and Other Items",
+360.0,
+58.9,
+537.0,
+70.8
+],
+[
+"ending",
+195.6,
+99.3,
+216.8,
+107.5
+],
+[
+"Partner\u2019s Share of Income, Deductions,",
+36.0,
+111.2,
+247.4,
+125.4
+],
+[
+"See separate instructions.",
+215.2,
+128.4,
+302.4,
+136.8
+],
+[
+"Credits, etc.",
+36.0,
+124.2,
+103.0,
+138.4
+],
+[
+"OMB No. 1545-0123",
+511.0,
+36.9,
+576.0,
+45.1
+],
+[
+"Ordinary business income (loss)",
+334.2,
+73.3,
+430.8,
+81.5
+],
+[
+"Net rental real estate income (loss)",
+333.2,
+97.3,
+441.2,
+105.5
+],
+[
+"Other net rental income (loss)",
+334.2,
+121.3,
+426.0,
+129.4
+],
+[
+"Guaranteed payments for services",
+334.2,
+145.3,
+441.7,
+153.5
+],
+[
+"Guaranteed payments for capital",
+334.2,
+169.3,
+436.8,
+177.5
+],
+[
+"Schedule K-3 is attached if",
+472.0,
+169.3,
+556.5,
+177.5
+],
+[
+"checked . . . . .",
+472.0,
+179.3,
+553.9,
+187.5
+],
+[
+"Total guaranteed payments",
+334.2,
+193.3,
+419.9,
+201.5
+],
+[
+"Alternative minimum tax (AMT) items",
+471.0,
+193.3,
+574.0,
+201.5
+],
+[
+"Interest income",
+334.2,
+217.3,
+382.6,
+225.5
+],
+[
+"Ordinary dividends",
+334.2,
+241.3,
+393.2,
+249.5
+],
+[
+"Tax-exempt income and",
+471.0,
+265.3,
+547.2,
+273.5
+],
+[
+"nondeductible expenses",
+471.0,
+273.7,
+547.6,
+281.9
+],
+[
+"Distributions",
+471.0,
+349.3,
+510.3,
+357.5
+],
+[
+"Other information",
+471.0,
+397.3,
+525.7,
+405.5
+],
+[
+"Foreign taxes paid or accrued",
+471.0,
+505.3,
+564.6,
+513.5
+],
+[
+"For calendar year 2025, or tax year",
+193.2,
+82.3,
+302.4,
+90.5
+],
+[
+"beginning",
+71.0,
+99.3,
+101.8,
+107.5
+],
+[
+"Part I",
+48.4,
+143.4,
+74.0,
+155.3
+],
+[
+"Amended K-1",
+415.2,
+39.3,
+458.6,
+47.5
+],
+[
+"Information About the Partnership",
+86.4,
+143.4,
+249.0,
+155.3
+],
+[
+"Partnership\u2019s employer identification number",
+58.4,
+159.3,
+198.6,
+167.5
+],
+[
+"Partnership\u2019s name, address, city, state, and ZIP code",
+58.4,
+183.3,
+228.3,
+191.5
+],
+[
+"IRS center where partnership filed return:",
+58.4,
+230.8,
+179.3,
+239.0
+],
+[
+"Check if this is a publicly traded partnership (PTP)",
+72.0,
+242.3,
+228.0,
+250.5
+],
+[
+"Part II",
+47.0,
+251.4,
+75.5,
+263.3
+],
+[
+"Information About the Partner",
+86.4,
+251.4,
+229.0,
+263.3
+],
+[
+"Partner\u2019s SSN or TIN (Do not use TIN of a disregarded entity. See instructions.)",
+58.4,
+267.3,
+304.7,
+275.5
+],
+[
+"Qualified dividends",
+334.2,
+265.3,
+394.0,
+273.5
+],
+[
+"Name, address, city, state, and ZIP code for partner entered in E. See instructions.",
+58.4,
+291.3,
+306.1,
+299.5
+],
+[
+"Dividend equivalents",
+334.2,
+289.3,
+399.2,
+297.5
+],
+[
+"Royalties",
+334.2,
+313.3,
+362.8,
+321.5
+],
+[
+"Limited partner or other LLC",
+194.4,
+338.7,
+283.1,
+346.9
+],
+[
+"member",
+194.4,
+347.1,
+220.3,
+355.3
+],
+[
+"Net short-term capital gain (loss)",
+334.2,
+337.3,
+436.1,
+345.5
+],
+[
+"Foreign partner",
+194.4,
+363.3,
+242.4,
+371.5
+],
+[
+"Net long-term capital gain (loss)",
+334.2,
+361.3,
+433.6,
+369.5
+],
+[
+"Collectibles (28%) gain (loss)",
+334.2,
+385.3,
+424.3,
+393.5
+],
+[
+"Unrecaptured section 1250 gain",
+334.2,
+409.3,
+434.6,
+417.5
+],
+[
+"Net section 1231 gain (loss)",
+334.2,
+433.3,
+420.7,
+441.5
+],
+[
+"Other income (loss)",
+334.2,
+457.3,
+394.8,
+465.5
+],
+[
+"Section 179 deduction",
+334.2,
+505.3,
+404.9,
+513.5
+],
+[
+"Other deductions",
+334.2,
+529.3,
+388.5,
+537.5
+],
+[
+"General partner or LLC",
+72.0,
+338.7,
+143.8,
+346.9
+],
+[
+"member-manager",
+72.0,
+347.1,
+128.2,
+355.3
+],
+[
+"Domestic partner",
+72.0,
+363.3,
+126.1,
+371.5
+],
+[
+"If the partner is a disregarded entity (DE), enter the partner\u2019s:",
+72.0,
+375.3,
+261.4,
+383.5
+],
+[
+"What type of entity is this partner?",
+57.6,
+398.3,
+165.0,
+406.5
+],
+[
+"If this partner is a retirement plan (IRA/SEP/Keogh/etc.), check here",
+57.6,
+411.3,
+268.1,
+419.5
+],
+[
+"Partner\u2019s share of profit, loss, and capital (see instructions):",
+57.6,
+423.3,
+243.0,
+431.5
+],
+[
+"Beginning",
+110.0,
+432.7,
+143.6,
+441.0
+],
+[
+"Ending",
+229.8,
+432.7,
+253.0,
+441.0
+],
+[
+"Profit",
+57.6,
+447.3,
+74.3,
+455.5
+],
+[
+"Capital",
+57.6,
+470.8,
+78.8,
+479.0
+],
+[
+"Check if decrease is due to:",
+57.6,
+483.3,
+144.9,
+491.5
+],
+[
+"Exchange of partnership interest. See instructions.",
+115.2,
+495.3,
+273.0,
+503.5
+],
+[
+"Partner\u2019s share of liabilities:",
+57.6,
+507.3,
+143.7,
+515.5
+],
+[
+"Beginning",
+160.6,
+516.7,
+194.2,
+525.0
+],
+[
+"Nonrecourse",
+57.6,
+531.3,
+97.9,
+539.5
+],
+[
+"Qualified nonrecourse",
+57.6,
+546.9,
+126.3,
+555.1
+],
+[
+"financing . . .",
+57.6,
+555.3,
+121.9,
+563.5
+],
+[
+"Recourse",
+57.6,
+566.8,
+86.2,
+575.0
+],
+[
+"Ending",
+251.2,
+516.7,
+274.4,
+525.0
+],
+[
+"Check this box if item K1 includes liability amounts from lower-tier partnerships",
+57.6,
+578.3,
+288.0,
+586.5
+],
+[
+"Check if any of the above liability is subject to guarantees or other",
+57.6,
+590.3,
+288.0,
+598.5
+],
+[
+"payment obligations by the partner. See instructions . . . . .",
+57.6,
+599.3,
+277.9,
+607.5
+],
+[
+"Partner\u2019s Capital Account Analysis",
+122.3,
+614.7,
+237.7,
+623.0
+],
+[
+"Beginning capital account",
+57.6,
+627.2,
+144.6,
+635.5
+],
+[
+"Capital contributed during the year .",
+57.6,
+639.3,
+169.9,
+647.5
+],
+[
+"Current year net income (loss) .",
+57.6,
+651.3,
+157.9,
+659.5
+],
+[
+"Ending capital account",
+57.6,
+686.2,
+134.2,
+694.5
+],
+[
+"Did the partner contribute property with a built-in gain (loss)?",
+58.4,
+699.3,
+248.6,
+707.5
+],
+[
+"If \u201cYes,\u201d attach statement. See instructions.",
+136.8,
+711.3,
+273.2,
+719.5
+],
+[
+"Partner\u2019s Share of Net Unrecognized Section 704(c) Gain or (Loss)",
+70.1,
+723.2,
+289.9,
+731.5
+],
+[
+"Beginning",
+57.6,
+734.3,
+89.0,
+742.5
+],
+[
+"Ending .",
+57.6,
+746.3,
+85.9,
+754.5
+],
+[
+"More than one activity for at-risk purposes*",
+345.6,
+602.3,
+480.9,
+610.5
+],
+[
+"More than one activity for passive activity purposes*",
+345.6,
+614.3,
+508.9,
+622.5
+],
+[
+"*See attached statement for additional information.",
+316.6,
+624.9,
+522.7,
+635.4
+],
+[
+"Other increase (decrease) (attach explanation) $",
+57.6,
+663.3,
+193.4,
+671.9
+],
+[
+"Withdrawals and distributions .",
+57.6,
+675.3,
+157.9,
+683.5
+],
+[
+"For IRS Use Only",
+314.5,
+661.3,
+325.0,
+730.7
+],
+[
+"Sale or",
+72.0,
+495.3,
+96.3,
+503.5
+],
+[
+"For Paperwork Reduction Act Notice, see the Instructions for Form 1065. www.irs.gov/Form1065 Cat. No. 11394R Schedule K-1 (Form 1065) 2025 Created 2/26/25",
+36.0,
+759.2,
+576.0,
+767.5
+]
+],
+"fields": {
+"partnership_ein": [
+[
+[
+36.0,
+168.0,
+309.6,
+180.0
+]
+]
+],
+"partnership_name": [
+[
+[
+38.0,
+192.0,
+309.6,
+228.0
+]
+]
+],
+"partner_tin": [
+[
+[
+36.0,
+276.0,
+309.6,
+288.0
+]
+]
+],
+"partner_name": [
+[
+[
+38.0,
+300.0,
+309.6,
+336.0
+]
+]
+],
+"ordinary_income": [
+[
+[
+331.2,
+82.0,
+445.6,
+96.0
+]
+]
+],
+"rental_income": [
+[
+[
+331.2,
+106.0,
+445.6,
+120.0
+]
+]
+],
+"interest_income": [
+[
+[
+331.2,
+226.0,
+445.6,
+240.0
+]
+]
+],
+"distributions": [
+[
+[
+468.0,
+358.0,
+574.0,
+372.0
+]
+]
+]
+}
+},
+"1095-A": {
+"form": "f1095a",
+"page": [
+611.976,
+791.968
+],
+"lines": [
+[
+"1095-A",
+56.2,
+32.4,
+110.3,
+54.0
+],
+[
+"Department of the Treasury",
+36.0,
+65.7,
+115.7,
+73.2
+],
+[
+"Internal Revenue Service",
+36.0,
+73.7,
+108.1,
+81.2
+],
+[
+"Part I",
+41.2,
+89.4,
+66.8,
+101.3
+],
+[
+"Health Insurance Marketplace Statement",
+139.9,
+34.5,
+400.1,
+51.1
+],
+[
+"Do not attach to your tax return. Keep for your records.",
+165.6,
+61.0,
+376.0,
+70.5
+],
+[
+"Go to www.irs.gov/Form1095A for instructions and the latest information.",
+130.4,
+71.9,
+409.6,
+81.5
+],
+[
+"OMB No. 1545-2232",
+500.3,
+38.3,
+565.3,
+46.5
+],
+[
+"CORRECTED",
+434.2,
+62.1,
+482.8,
+71.4
+],
+[
+"Recipient Information",
+81.0,
+88.4,
+184.1,
+100.3
+],
+[
+"1 Marketplace identifier",
+43.0,
+109.2,
+118.3,
+117.5
+],
+[
+"2 Marketplace-assigned policy number",
+194.2,
+109.2,
+318.0,
+117.5
+],
+[
+"3 Policy issuer\u2019s name",
+338.2,
+109.2,
+412.1,
+117.5
+],
+[
+"4 Recipient\u2019s name",
+43.0,
+133.2,
+105.0,
+141.5
+],
+[
+"5 Recipient\u2019s SSN",
+338.2,
+133.2,
+398.9,
+141.5
+],
+[
+"6 Recipient\u2019s date of birth",
+460.6,
+133.2,
+543.2,
+141.5
+],
+[
+"7 Recipient\u2019s spouse\u2019s name",
+43.0,
+157.2,
+135.2,
+165.5
+],
+[
+"8 Recipient\u2019s spouse\u2019s SSN",
+338.2,
+157.2,
+429.1,
+165.5
+],
+[
+"9 Recipient\u2019s spouse\u2019s date of birth",
+460.6,
+157.2,
+573.4,
+165.5
+],
+[
+"10 Policy start date",
+39.0,
+181.2,
+101.4,
+189.5
+],
+[
+"11 Policy termination date",
+190.2,
+181.2,
+273.7,
+189.5
+],
+[
+"12 Street address (including apartment no.)",
+334.2,
+181.2,
+473.3,
+189.5
+],
+[
+"13 City or town",
+39.0,
+205.2,
+88.7,
+213.5
+],
+[
+"14 State or province",
+190.2,
+205.2,
+255.5,
+213.5
+],
+[
+"15 Country and ZIP or foreign postal code",
+334.2,
+205.2,
+469.7,
+213.5
+],
+[
+"Part II",
+39.8,
+233.4,
+68.2,
+245.3
+],
+[
+"Covered Individuals",
+81.0,
+232.5,
+175.1,
+244.4
+],
+[
+"A. Covered individual name",
+97.4,
+256.2,
+183.4,
+264.5
+],
+[
+"B. Covered individual SSN",
+234.0,
+256.2,
+313.2,
+264.5
+],
+[
+"C. Covered individual",
+327.9,
+255.8,
+392.1,
+264.1
+],
+[
+"date of birth",
+342.0,
+264.3,
+378.0,
+272.5
+],
+[
+"D. Coverage start date",
+412.4,
+256.2,
+480.4,
+264.5
+],
+[
+"E. Coverage termination date",
+490.8,
+256.2,
+574.8,
+264.5
+],
+[
+"Part III",
+38.3,
+401.4,
+69.7,
+413.3
+],
+[
+"Coverage Information",
+81.0,
+400.5,
+184.9,
+412.4
+],
+[
+"Month",
+85.7,
+426.1,
+108.7,
+435.4
+],
+[
+"A. Monthly enrollment premiums",
+161.4,
+421.9,
+277.8,
+431.5
+],
+[
+"B. Monthly second lowest cost silver",
+287.2,
+421.9,
+418.4,
+431.5
+],
+[
+"plan (SLCSP) premium",
+312.2,
+431.1,
+393.4,
+440.4
+],
+[
+"C. Monthly advance payment of",
+443.3,
+421.9,
+557.5,
+431.5
+],
+[
+"premium tax credit",
+466.8,
+431.1,
+534.0,
+440.4
+],
+[
+"21 January",
+40.0,
+457.9,
+83.9,
+467.5
+],
+[
+"22 February",
+40.0,
+481.9,
+87.3,
+491.5
+],
+[
+"23 March",
+40.0,
+505.9,
+78.2,
+515.5
+],
+[
+"24 April",
+40.0,
+529.9,
+71.7,
+539.5
+],
+[
+"25 May",
+40.0,
+553.9,
+70.8,
+563.5
+],
+[
+"26 June",
+40.0,
+577.9,
+72.9,
+587.5
+],
+[
+"27 July",
+40.0,
+601.9,
+69.9,
+611.5
+],
+[
+"28 August",
+40.0,
+625.9,
+80.8,
+635.5
+],
+[
+"29 September",
+40.0,
+649.9,
+95.1,
+659.5
+],
+[
+"30 October",
+40.0,
+673.9,
+84.8,
+683.5
+],
+[
+"31 November",
+40.0,
+697.9,
+92.8,
+707.5
+],
+[
+"32 December",
+40.0,
+721.9,
+92.6,
+731.5
+],
+[
+"33 Annual Totals",
+40.0,
+745.9,
+107.7,
+755.5
+],
+[
+"For Privacy Act and Paperwork Reduction Act Notice, see separate instructions.",
+36.0,
+757.9,
+341.2,
+767.5
+],
+[
+"Cat. No. 60703Q",
+368.6,
+759.3,
+421.2,
+767.5
+],
+[
+"Form 1095-A (2026) Created 5/12/26",
+450.4,
+756.4,
+576.0,
+768.3
+]
+],
+"fields": {
+"policy_number": [
+[
+[
+187.2,
+118.0,
+331.2,
+132.0
+]
+]
+],
+"marketplace_name": [
+[
+[
+332.2,
+118.0,
+576.0,
+132.0
+]
+]
+],
+"recipient_name": [
+[
+[
+36.0,
+142.0,
+330.4,
+156.0
+]
+]
+],
+"recipient_tin": [
+[
+[
+331.2,
+142.0,
+453.6,
+156.0
+]
+]
+],
+"annual_premium": [
+[
+[
+158.4,
+732.0,
+280.1,
+756.0
+]
+]
+],
+"annual_slcsp": [
+[
+[
+280.8,
+732.0,
+424.1,
+756.0
+]
+]
+],
+"annual_aptc": [
+[
+[
+424.8,
+732.0,
+576.0,
+756.0
+]
+]
+]
+}
+},
+"1095-C": {
+"form": "f1095c",
+"page": [
+792.0,
+612.0
+],
+"lines": [
+[
+"600120",
+712.8,
+37.5,
+756.0,
+48.2
+],
+[
+"1095-C",
+54.3,
+66.3,
+120.0,
+92.8
+],
+[
+"Department of the Treasury",
+36.0,
+90.7,
+121.8,
+98.9
+],
+[
+"Internal Revenue Service",
+36.0,
+97.7,
+113.7,
+105.9
+],
+[
+"Part I",
+41.2,
+107.4,
+66.8,
+119.3
+],
+[
+"Do not attach to your tax return. Keep for your records.",
+244.0,
+85.9,
+454.4,
+95.5
+],
+[
+"Go to www.irs.gov/Form1095C for instructions and the latest information.",
+209.3,
+96.9,
+489.1,
+106.5
+],
+[
+"Employee",
+80.0,
+107.4,
+127.0,
+119.3
+],
+[
+"OMB No. 1545-2251",
+669.5,
+72.9,
+734.5,
+81.1
+],
+[
+"CORRECTED",
+578.8,
+86.1,
+639.5,
+97.8
+],
+[
+"Applicable Large Employer Member (Employer)",
+440.0,
+107.4,
+664.5,
+119.3
+],
+[
+"1 Name of employee (f irst name, middle initial, last name)",
+36.0,
+120.7,
+215.1,
+129.5
+],
+[
+"2 Social security number (SSN)",
+263.2,
+121.2,
+360.3,
+129.5
+],
+[
+"3 Street address (including apartment no.)",
+36.0,
+145.2,
+167.3,
+153.5
+],
+[
+"4 City or town",
+36.0,
+169.2,
+79.8,
+177.5
+],
+[
+"5 State or province",
+263.2,
+169.2,
+322.7,
+177.5
+],
+[
+"6 Country and ZIP or foreign postal code",
+36.0,
+193.2,
+163.7,
+201.5
+],
+[
+"Part II",
+39.8,
+215.4,
+68.2,
+227.3
+],
+[
+"Employer-Provided Health Insurance Offer and Coverage",
+174.5,
+70.7,
+523.9,
+87.3
+],
+[
+"7 Name of employer",
+400.0,
+121.2,
+463.4,
+129.5
+],
+[
+"8 Employer identification number (EIN)",
+616.0,
+121.2,
+735.9,
+129.5
+],
+[
+"9 Street address (including room or suite no.)",
+400.0,
+145.2,
+540.8,
+153.5
+],
+[
+"10 Contact telephone number",
+616.0,
+145.2,
+709.5,
+153.5
+],
+[
+"11 City or town",
+400.0,
+169.2,
+447.7,
+177.5
+],
+[
+"12 State or province",
+616.0,
+169.2,
+679.4,
+177.5
+],
+[
+"13 Country and ZIP or foreign postal code",
+400.0,
+193.2,
+531.6,
+201.5
+],
+[
+"Employee Offer of Coverage",
+80.0,
+215.4,
+214.8,
+227.3
+],
+[
+"All 12 months",
+106.4,
+229.1,
+145.6,
+238.4
+],
+[
+"Employee\u2019s Age on January 1",
+306.4,
+215.4,
+447.0,
+227.3
+],
+[
+"Plan Start Month (enter 2-digit number):",
+508.0,
+215.4,
+680.1,
+227.3
+],
+[
+"14 Offer of",
+36.0,
+240.3,
+71.3,
+248.7
+],
+[
+"Coverage (enter",
+36.0,
+247.7,
+85.9,
+255.9
+],
+[
+"required code)",
+36.0,
+255.0,
+81.4,
+263.1
+],
+[
+"15 Employee",
+36.0,
+266.6,
+78.7,
+274.9
+],
+[
+"Required",
+36.0,
+274.7,
+64.4,
+282.9
+],
+[
+"Contribution (see",
+36.0,
+282.7,
+89.5,
+290.9
+],
+[
+"instructions)",
+36.0,
+290.7,
+74.1,
+298.9
+],
+[
+"16 Section 4980H",
+36.0,
+302.6,
+92.0,
+310.9
+],
+[
+"Safe Harbor and",
+36.0,
+310.7,
+87.5,
+318.9
+],
+[
+"Other Relief (enter",
+36.0,
+318.7,
+92.7,
+326.9
+],
+[
+"code, if applicable)",
+36.0,
+326.7,
+95.1,
+334.9
+],
+[
+"17 ZIP code",
+36.0,
+362.2,
+74.0,
+370.5
+],
+[
+"For Privacy Act and Paperwork Reduction Act Notice, see separate instructions.",
+36.0,
+373.9,
+341.2,
+383.5
+],
+[
+"Cat. No. 60705M",
+459.3,
+375.3,
+512.7,
+383.5
+],
+[
+"Form 1095-C (2026) Created 4/3/26",
+633.3,
+372.4,
+756.4,
+384.3
+]
+],
+"fields": {
+"employee_name": [
+[
+[
+36.0,
+130.0,
+136.1,
+144.0
+],
+[
+166.6,
+130.0,
+258.4,
+144.0
+]
+]
+],
+"employee_ssn": [
+[
+[
+260.2,
+130.0,
+396.0,
+144.0
+]
+]
+],
+"employer_name": [
+[
+[
+397.0,
+130.0,
+611.2,
+144.0
+]
+]
+],
+"employer_ein": [
+[
+[
+613.0,
+130.0,
+756.0,
+144.0
+]
+]
+],
+"offer_code": [
+[
+[
+100.8,
+252.0,
+151.2,
+264.0
+]
+]
+]
+}
+}
+}

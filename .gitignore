@@ -1,0 +1,20 @@
+# Runtime and local installs
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.custody/
+logs/
+runs/
+cache/
+rehearsal/
+*.pid
+.DS_Store
+
+# Regenerated demo offices (seeds stay committed)
+demo-office/
+showcase-office/runs/
+desks/*/runs/
+desks/*/cache/
+desks/*/.pytest_cache/

@@ -1,0 +1,10 @@
+# CPA Office Kit. Paths may be left blank: the kit then uses a bundled desks/ folder,
+# or the sibling TokenMax projects (project52, project54, project55) next to this one.
+# All values are local paths. The kit binds to 127.0.0.1:4456 only.
+
+port = 4456
+# office = "demo-office"
+# taxintake = "../project52"
+# desk1099 = "../project54"
+# bankrec = "../project55"
+# renewal = "../project53"

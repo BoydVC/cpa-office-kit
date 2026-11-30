@@ -1,0 +1,20 @@
+#!/usr/bin/env bash
+ROOT="$(cd "$(dirname "$0")" && pwd)"
+cd "$ROOT"
+PY="$ROOT/.venv/bin/python3"
+[ -x "$PY" ] || PY=python3
+export PYTHONPATH="$ROOT${PYTHONPATH:+:$PYTHONPATH}"
+# An offline copy ships desks/. Always use those, even if the shell still has
+# CPA_1099 / CPA_TAXINTAKE / CPA_BANKREC pointing at another tree.
+if [ -x "$ROOT/desks/1099/n9" ]; then
+  export CPA_TAXINTAKE="$ROOT/desks/taxintake"
+  export CPA_1099="$ROOT/desks/1099"
+  export CPA_BANKREC="$ROOT/desks/bankrec"
+  if [ -x "$ROOT/desks/receiptdesk/rc" ]; then
+    export CPA_RECEIPTDESK="$ROOT/desks/receiptdesk"
+  fi
+fi
+# In a source checkout (no desks/), leave CPA_* unset so the kit finds the
+# sibling projects (project52/54/55) or kit.toml paths.
+if [ "$1" = "test" ]; then shift; exec "$PY" -m pytest -q tests "$@"; fi
+exec "$PY" -m cpaoffice "$@"

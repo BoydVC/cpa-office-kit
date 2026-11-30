@@ -1,0 +1,87 @@
+{
+  "id": "c2",
+  "name": "Mudlark Pottery Co",
+  "kind": "business",
+  "ein": "98-4172083",
+  "tin": "984172083",
+  "address": "9 Example Rd Ste 2",
+  "citystatezip": "Claywharf Mills, MD 21108",
+  "phone": "(410) 555-0177",
+  "tax_year": 2026,
+  "period": [
+    "2026-09-01",
+    "2026-09-30"
+  ],
+  "people": [
+    {
+      "first": "Ines",
+      "last": "Talcott",
+      "ssn": "912-00-7734",
+      "ssn_last4": "7734"
+    }
+  ],
+  "accounts": [
+    {
+      "id": "chk",
+      "name": "Operating Checking",
+      "kind": "bank",
+      "last4": "7734",
+      "gl": "10100",
+      "use": "business",
+      "opening": 4822500,
+      "statement_end": 5020093
+    },
+    {
+      "id": "bcard",
+      "name": "Studio Card",
+      "kind": "card",
+      "last4": "3306",
+      "gl": "21100",
+      "use": "business",
+      "opening": 88720,
+      "statement_end": 59901
+    }
+  ],
+  "prior_year": [
+    {
+      "type": "W2",
+      "payer": "Mudlark Pottery Co",
+      "person": "Ines Talcott"
+    }
+  ],
+  "vendors": [
+    {
+      "name": "Ashrim Clay Supply LLC",
+      "tin": "985506489",
+      "tin_type": "EIN",
+      "classification": "llc",
+      "llc_code": "P",
+      "address": "9 Example Yard Unit 1",
+      "citystatezip": "Pebblefen, MD 21061",
+      "kind": "nec",
+      "amount": 3120.4
+    },
+    {
+      "name": "Pinfold Kiln Repair",
+      "tin": "901787734",
+      "tin_type": "SSN",
+      "classification": "individual",
+      "person": "Bram Esterhazy",
+      "address": "9 Example Yard Unit 2",
+      "citystatezip": "Quarryfen, MD 21204",
+      "kind": "nec",
+      "amount": 2875.0
+    },
+    {
+      "name": "Harborline Freight LLC",
+      "tin": "986617590",
+      "tin_type": "EIN",
+      "classification": "llc",
+      "llc_code": "C",
+      "address": "9 Example Yard Unit 3",
+      "citystatezip": "Tidefen Landing, MD 21222",
+      "kind": "misc",
+      "amount": 1500.0
+    }
+  ]
+}

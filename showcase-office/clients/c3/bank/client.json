@@ -1,0 +1,33 @@
+{
+  "id": "c3",
+  "name": "Brambleferry Veterinary PC",
+  "ein": "98-5301964",
+  "period": [
+    "2026-09-01",
+    "2026-09-30"
+  ],
+  "prior_gl": "prior_gl.csv",
+  "accounts": [
+    {
+      "id": "chk",
+      "name": "Operating Checking",
+      "kind": "bank",
+      "last4": "1560",
+      "gl": "10100",
+      "use": "business",
+      "opening": 22140000,
+      "statement_end": 22332309
+    },
+    {
+      "id": "bcard",
+      "name": "Clinic Card",
+      "kind": "card",
+      "last4": "9044",
+      "gl": "21100",
+      "use": "business",
+      "opening": 433010,
+      "statement_end": 418852
+    }
+  ],
+  "chart": "./showcase-office/clients/c3/bank/chart.json"
+}

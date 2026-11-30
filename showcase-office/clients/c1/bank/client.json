@@ -1,0 +1,33 @@
+{
+  "id": "c1",
+  "name": "Cedarwick Lighting LLC",
+  "ein": "98-2614471",
+  "period": [
+    "2026-09-01",
+    "2026-09-30"
+  ],
+  "prior_gl": "prior_gl.csv",
+  "accounts": [
+    {
+      "id": "chk",
+      "name": "Operating Checking",
+      "kind": "bank",
+      "last4": "4418",
+      "gl": "10100",
+      "use": "business",
+      "opening": 12500000,
+      "statement_end": 12525478
+    },
+    {
+      "id": "bcard",
+      "name": "Trade Card",
+      "kind": "card",
+      "last4": "7721",
+      "gl": "21100",
+      "use": "business",
+      "opening": 214550,
+      "statement_end": 225835
+    }
+  ],
+  "chart": "./showcase-office/clients/c1/bank/chart.json"
+}

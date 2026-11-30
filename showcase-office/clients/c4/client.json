@@ -1,0 +1,85 @@
+{
+  "id": "c4",
+  "name": "Hopstair Bakery LLC",
+  "kind": "business",
+  "ein": "98-6820347",
+  "tin": "986820347",
+  "address": "9 Example Rd Ste 4",
+  "citystatezip": "Maltkiln Row, MD 21228",
+  "phone": "(410) 555-0133",
+  "tax_year": 2026,
+  "period": [
+    "2026-09-01",
+    "2026-09-30"
+  ],
+  "people": [
+    {
+      "first": "Odette",
+      "last": "Kerrigan",
+      "ssn": "934-00-8891",
+      "ssn_last4": "8891"
+    }
+  ],
+  "accounts": [
+    {
+      "id": "chk",
+      "name": "Operating Checking",
+      "kind": "bank",
+      "last4": "8891",
+      "gl": "10100",
+      "use": "business",
+      "opening": 7640000,
+      "statement_end": 7526071
+    },
+    {
+      "id": "bcard",
+      "name": "Kitchen Card",
+      "kind": "card",
+      "last4": "2265",
+      "gl": "21100",
+      "use": "business",
+      "opening": 156400,
+      "statement_end": 146833
+    }
+  ],
+  "prior_year": [
+    {
+      "type": "W2",
+      "payer": "Hopstair Bakery LLC",
+      "person": "Odette Kerrigan"
+    }
+  ],
+  "vendors": [
+    {
+      "name": "Flaxmill Flour Co",
+      "tin": "989940823",
+      "tin_type": "EIN",
+      "classification": "c_corp",
+      "address": "9 Example Yard Unit 1",
+      "citystatezip": "Pebblefen, MD 21061",
+      "kind": "nec",
+      "amount": 4288.2
+    },
+    {
+      "name": "Dappledown Dairy LLC",
+      "tin": "981051934",
+      "tin_type": "EIN",
+      "classification": "llc",
+      "llc_code": "P",
+      "address": "9 Example Yard Unit 2",
+      "citystatezip": "Quarryfen, MD 21204",
+      "kind": "nec",
+      "amount": 2760.5
+    },
+    {
+      "name": "Thimblewick Refrigeration Inc",
+      "tin": "982162045",
+      "tin_type": "EIN",
+      "classification": "c_corp",
+      "address": "9 Example Yard Unit 3",
+      "citystatezip": "Tidefen Landing, MD 21222",
+      "kind": "nec",
+      "amount": 900.0
+    }
+  ]
+}

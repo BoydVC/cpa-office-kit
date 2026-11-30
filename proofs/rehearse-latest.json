@@ -1,0 +1,274 @@
+{
+  "at": "2026-11-28 16:11:07 EST",
+  "office": "/tmp/cpaoffice-rehearse",
+  "runs": [
+    {
+      "run": 1,
+      "wall_seconds": 15.76,
+      "ok": true,
+      "steps": [
+        {
+          "step": "client",
+          "seconds": 0.07,
+          "ok": true
+        },
+        {
+          "step": "tax",
+          "client": null,
+          "seconds": 14.15,
+          "ok": true
+        },
+        {
+          "step": "1099",
+          "client": "c1",
+          "seconds": 1.6,
+          "ok": true
+        },
+        {
+          "step": "1099",
+          "client": "c2",
+          "seconds": 2.03,
+          "ok": true
+        },
+        {
+          "step": "1099",
+          "client": "c3",
+          "seconds": 1.71,
+          "ok": true
+        },
+        {
+          "step": "1099",
+          "client": "c4",
+          "seconds": 1.58,
+          "ok": true
+        },
+        {
+          "step": "1099",
+          "client": "c5",
+          "seconds": 1.75,
+          "ok": true
+        },
+        {
+          "step": "bank",
+          "client": "c1",
+          "seconds": 0.44,
+          "ok": true
+        },
+        {
+          "step": "bank",
+          "client": "c2",
+          "seconds": 0.39,
+          "ok": true
+        },
+        {
+          "step": "bank",
+          "client": "c3",
+          "seconds": 0.39,
+          "ok": true
+        },
+        {
+          "step": "bank",
+          "client": "c4",
+          "seconds": 0.39,
+          "ok": true
+        },
+        {
+          "step": "bank",
+          "client": "c5",
+          "seconds": 0.38,
+          "ok": true
+        },
+        {
+          "step": "packet",
+          "client": null,
+          "seconds": 0.06,
+          "ok": true
+        }
+      ],
+      "tax_docs": 10,
+      "forms": 7,
+      "bank_auto": 37,
+      "bank_txns": 70,
+      "queue": 53
+    },
+    {
+      "run": 2,
+      "wall_seconds": 15.61,
+      "ok": true,
+      "steps": [
+        {
+          "step": "client",
+          "seconds": 0.07,
+          "ok": true
+        },
+        {
+          "step": "tax",
+          "client": null,
+          "seconds": 14.33,
+          "ok": true
+        },
+        {
+          "step": "1099",
+          "client": "c1",
+          "seconds": 1.46,
+          "ok": true
+        },
+        {
+          "step": "1099",
+          "client": "c2",
+          "seconds": 1.69,
+          "ok": true
+        },
+        {
+          "step": "1099",
+          "client": "c3",
+          "seconds": 1.81,
+          "ok": true
+        },
+        {
+          "step": "1099",
+          "client": "c4",
+          "seconds": 1.64,
+          "ok": true
+        },
+        {
+          "step": "1099",
+          "client": "c5",
+          "seconds": 1.91,
+          "ok": true
+        },
+        {
+          "step": "bank",
+          "client": "c1",
+          "seconds": 0.41,
+          "ok": true
+        },
+        {
+          "step": "bank",
+          "client": "c2",
+          "seconds": 0.42,
+          "ok": true
+        },
+        {
+          "step": "bank",
+          "client": "c3",
+          "seconds": 0.42,
+          "ok": true
+        },
+        {
+          "step": "bank",
+          "client": "c4",
+          "seconds": 0.44,
+          "ok": true
+        },
+        {
+          "step": "bank",
+          "client": "c5",
+          "seconds": 0.44,
+          "ok": true
+        },
+        {
+          "step": "packet",
+          "client": null,
+          "seconds": 0.04,
+          "ok": true
+        }
+      ],
+      "tax_docs": 10,
+      "forms": 7,
+      "bank_auto": 37,
+      "bank_txns": 70,
+      "queue": 53
+    },
+    {
+      "run": 3,
+      "wall_seconds": 15.11,
+      "ok": true,
+      "steps": [
+        {
+          "step": "client",
+          "seconds": 0.08,
+          "ok": true
+        },
+        {
+          "step": "tax",
+          "client": null,
+          "seconds": 13.72,
+          "ok": true
+        },
+        {
+          "step": "1099",
+          "client": "c1",
+          "seconds": 1.62,
+          "ok": true
+        },
+        {
+          "step": "1099",
+          "client": "c2",
+          "seconds": 1.77,
+          "ok": true
+        },
+        {
+          "step": "1099",
+          "client": "c3",
+          "seconds": 1.67,
+          "ok": true
+        },
+        {
+          "step": "1099",
+          "client": "c4",
+          "seconds": 1.73,
+          "ok": true
+        },
+        {
+          "step": "1099",
+          "client": "c5",
+          "seconds": 1.75,
+          "ok": true
+        },
+        {
+          "step": "bank",
+          "client": "c1",
+          "seconds": 0.4,
+          "ok": true
+        },
+        {
+          "step": "bank",
+          "client": "c2",
+          "seconds": 0.46,
+          "ok": true
+        },
+        {
+          "step": "bank",
+          "client": "c3",
+          "seconds": 0.4,
+          "ok": true
+        },
+        {
+          "step": "bank",
+          "client": "c4",
+          "seconds": 0.38,
+          "ok": true
+        },
+        {
+          "step": "bank",
+          "client": "c5",
+          "seconds": 0.44,
+          "ok": true
+        },
+        {
+          "step": "packet",
+          "client": null,
+          "seconds": 0.04,
+          "ok": true
+        }
+      ],
+      "tax_docs": 10,
+      "forms": 7,
+      "bank_auto": 37,
+      "bank_txns": 70,
+      "queue": 53
+    }
+  ],
+  "not_boyd_signed": true
+}

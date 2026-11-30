@@ -1,0 +1,88 @@
+:root{--bg:#18191b;--panel:#212326;--panel2:#2a2d31;--line:#3b3f44;--ink:#e4e6e8;--muted:#b0b5ba;--dim:#959ba1;--hi:#f4f5f6;
+--focus:#e0b968;--good:#9cc796;--warn:#e7a596;--amber:#e0c27a;--blue:#9dbbd6}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+html,body{margin:0;background:var(--bg);color:var(--ink);font:14px/1.45 "DejaVu Sans","Liberation Sans",Arial,sans-serif}
+h1,h2,h3{font-family:"DejaVu Serif",Georgia,serif;color:var(--hi);font-weight:600}
+.num,td.num,.mono{font-family:"DejaVu Sans Mono","Liberation Mono",monospace;font-variant-numeric:tabular-nums}
+header{display:flex;align-items:center;gap:1.4rem;padding:.55rem 1.2rem;border-bottom:1px solid var(--line);background:var(--panel)}
+.brand{display:flex;align-items:baseline;gap:.5rem}
+header h1{margin:0;font-size:1.25rem}
+.v{font-size:.75rem;color:var(--muted);border:1px solid var(--line);border-radius:3px;padding:0 .3rem}
+nav{display:flex;gap:.2rem}
+nav a{color:var(--muted);text-decoration:none;padding:.3rem .65rem;border-radius:3px;border:1px solid transparent}
+nav a.on{color:var(--hi);border-color:var(--line);background:var(--panel2)}
+nav a:hover{color:var(--hi)}
+.count{color:var(--amber);font-family:"DejaVu Sans Mono",monospace;font-size:.85rem}
+.batch{margin-left:auto;display:flex;gap:.4rem;align-items:center;color:var(--muted);font-size:.85rem}
+select,input{font:inherit;padding:.3rem .45rem;border:1px solid var(--line);border-radius:3px;background:var(--panel2);color:var(--hi)}
+kbd{font:600 .72rem "DejaVu Sans Mono",monospace;border:1px solid var(--line);border-bottom-width:2px;border-radius:3px;padding:0 .28rem;color:var(--muted);background:var(--bg)}
+.line{margin:0;padding:.45rem 1.2rem;color:var(--muted);border-bottom:1px solid var(--line);font-size:.9rem}
+.line b{color:var(--hi);font-weight:600}
+.line .warnt{color:var(--amber)}
+main{padding:1rem 1.2rem;max-width:1560px}
+:focus-visible{outline:2px solid var(--focus);outline-offset:1px}
+a{color:var(--focus)}
+table{border-collapse:collapse;width:100%;font-size:.88rem}
+th,td{text-align:left;padding:.32rem .5rem;border-bottom:1px solid var(--line);vertical-align:middle}
+th{color:var(--muted);font-weight:600;font-size:.8rem}
+td.num,th.num{text-align:right}
+tr.sel td{background:#2c2f34}
+tr.sel td:first-child{box-shadow:inset 3px 0 0 var(--focus)}
+tbody tr{cursor:pointer}
+.dim{color:var(--dim)}
+.tag{display:inline-block;font-size:.76rem;padding:0 .35rem;border:1px solid var(--line);border-radius:3px;color:var(--muted)}
+.tag.miss{color:var(--amber);border-color:#6e5e33}
+.tag.ok{color:var(--good);border-color:#4d6b4a}
+.tag.rev{color:var(--warn);border-color:#7a4b42}
+.tag.new{color:var(--blue);border-color:#4a6075}
+.bar{display:inline-block;width:110px;height:7px;background:var(--panel2);border:1px solid var(--line);vertical-align:middle;margin-right:.4rem}
+.bar i{display:block;height:100%;background:var(--good)}
+.split{display:grid;grid-template-columns:minmax(0,1fr) minmax(360px,520px);gap:1.2rem;align-items:start}
+.panel{border:1px solid var(--line);background:var(--panel);border-radius:4px;padding:.7rem .9rem}
+.panel h2{margin:.1rem 0 .5rem;font-size:1.08rem}
+.panel h3{margin:.8rem 0 .35rem;font-size:.95rem}
+.actions{display:flex;gap:.5rem;flex-wrap:wrap;margin:.6rem 0}
+button{font:inherit;color:var(--hi);background:#3a3f45;border:1px solid var(--line);border-radius:3px;padding:.38rem .75rem;cursor:pointer}
+button.ghost{background:transparent;color:var(--ink)}
+button:hover{border-color:var(--muted)}
+pre.letter{white-space:pre-wrap;font:13px/1.5 "DejaVu Sans Mono",monospace;background:var(--panel2);border:1px solid var(--line);padding:.7rem;border-radius:3px;max-height:420px;overflow:auto;color:var(--ink)}
+.files a{display:block;margin:.15rem 0}
+/* review */
+.rv{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(330px,1fr);gap:1.2rem;align-items:start}
+.crop{border:1px solid var(--line);background:#fff;border-radius:3px;width:100%;display:block}
+.rvhead{display:flex;justify-content:space-between;align-items:baseline;gap:1rem;margin-bottom:.4rem}
+.rvhead .pos{color:var(--muted);font-family:"DejaVu Sans Mono",monospace}
+.ftitle{font-family:"DejaVu Serif",Georgia,serif;font-size:1.35rem;color:var(--hi);margin:.1rem 0 .2rem}
+.meta{color:var(--muted);font-size:.86rem;margin:.1rem 0 .6rem}
+.valbox{font:1.5rem "DejaVu Sans Mono",monospace;width:100%;padding:.4rem .55rem;margin:.2rem 0 .3rem}
+.why{color:var(--amber);font-size:.86rem;margin:.3rem 0}
+.conf{font-size:.8rem;color:var(--muted)}
+.cands{display:flex;flex-wrap:wrap;gap:.35rem;margin:.4rem 0 .6rem}
+.cand{font:.9rem "DejaVu Sans Mono",monospace;background:var(--panel2);border:1px solid var(--line);border-radius:3px;padding:.2rem .45rem;color:var(--ink);cursor:pointer}
+.cand kbd{margin-right:.3rem}
+.opts{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:.3rem;margin:.4rem 0}
+.opt{background:var(--panel2);border:1px solid var(--line);border-radius:3px;padding:.3rem .45rem;cursor:pointer;color:var(--ink);text-align:left;font:inherit}
+.opt.cur{border-color:var(--focus)}
+.keysline{color:var(--dim);font-size:.82rem;margin-top:.7rem}
+.done{padding:2rem;text-align:left}
+/* docs */
+.pagewrap{position:relative;border:1px solid var(--line);background:#fff;border-radius:3px;overflow:hidden}
+.pagewrap img{display:block;width:100%}
+.ov{position:absolute;border:2px solid var(--good);background:rgba(156,199,150,.12)}
+.ov.review{border-color:#c98d2e;background:rgba(224,194,122,.22)}
+.ov.fixed{border-color:#5d8fbf;background:rgba(157,187,214,.18)}
+.ov.cur{outline:3px solid #c98d2e}
+.ftable td:first-child{color:var(--muted)}
+.help-overlay{position:fixed;inset:0;background:rgba(0,0,0,.62);display:flex;align-items:center;justify-content:center;z-index:9}
+.help-overlay .box{background:var(--panel);border:1px solid var(--line);border-radius:4px;padding:1rem 1.3rem;max-width:620px}
+.keys td{border:0;padding:.18rem .5rem}
+.toast{position:fixed;right:1rem;bottom:1rem;background:var(--panel2);border:1px solid var(--line);border-left:3px solid var(--good);padding:.5rem .8rem;border-radius:3px;color:var(--ink)}
+.hgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:1rem}
+.big{font:1.6rem "DejaVu Sans Mono",monospace;color:var(--hi)}
+.note{color:var(--dim);font-size:.82rem}
+.empty{color:var(--muted);padding:1rem 0}
+@media (max-width:900px){.split,.rv{grid-template-columns:1fr}header{flex-wrap:wrap}}
+
+.nw,.tag{white-space:nowrap}
+.small{font-size:.76rem}

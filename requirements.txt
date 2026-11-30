@@ -1,0 +1,12 @@
+# CPA Office Kit plus the bundled desks in desks/. All permissive licenses.
+# System: poppler-utils is optional and is not shipped (GPL-2.0; called as a program when present).
+openpyxl==3.1.5
+reportlab>=5.0.1
+pytest>=9.0
+playwright>=1.64
+rapidocr-onnxruntime==1.2.3
+onnxruntime
+opencv-python
+numpy
+pillow
+pypdf

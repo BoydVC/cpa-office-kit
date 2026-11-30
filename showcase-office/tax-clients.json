@@ -1,0 +1,82 @@
+{
+  "tax_year": 2026,
+  "firm": "Quillwick Ledger Studio (invented)",
+  "clients": [
+    {
+      "id": "c1",
+      "name": "Soren Paget",
+      "people": [
+        {
+          "first": "Soren",
+          "last": "Paget",
+          "ssn_last4": "4418"
+        }
+      ],
+      "address": "9 Example Rd Ste 1, Fennimore Cross, MD 21159",
+      "prior_year": [
+        {
+          "type": "W2",
+          "payer": "Cedarwick Lighting LLC",
+          "person": "Soren Paget"
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "name": "Ines Talcott",
+      "people": [
+        {
+          "first": "Ines",
+          "last": "Talcott",
+          "ssn_last4": "7734"
+        }
+      ],
+      "address": "9 Example Rd Ste 2, Claywharf Mills, MD 21108",
+      "prior_year": [
+        {
+          "type": "W2",
+          "payer": "Mudlark Pottery Co",
+          "person": "Ines Talcott"
+        }
+      ]
+    },
+    {
+      "id": "c3",
+      "name": "Quinlan Voss",
+      "people": [
+        {
+          "first": "Quinlan",
+          "last": "Voss",
+          "ssn_last4": "1560"
+        }
+      ],
+      "address": "9 Example Rd Ste 3, Otterbridge Green, MD 21012",
+      "prior_year": [
+        {
+          "type": "W2",
+          "payer": "Brambleferry Veterinary PC",
+          "person": "Quinlan Voss"
+        }
+      ]
+    },
+    {
+      "id": "c4",
+      "name": "Odette Kerrigan",
+      "people": [
+        {
+          "first": "Odette",
+          "last": "Kerrigan",
+          "ssn_last4": "8891"
+        }
+      ],
+      "address": "9 Example Rd Ste 4, Maltkiln Row, MD 21228",
+      "prior_year": [
+        {
+          "type": "W2",
+          "payer": "Hopstair Bakery LLC",
+          "person": "Odette Kerrigan"
+        }
+      ]
+    }
+  ]
+}

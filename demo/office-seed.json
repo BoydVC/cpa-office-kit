@@ -1,0 +1,340 @@
+{
+  "firm": {
+    "name": "Quillwick Ledger Studio (invented)",
+    "tax_year": 2026,
+    "period": [
+      "2026-09-01",
+      "2026-09-30"
+    ],
+    "not_boyd_signed": true
+  },
+  "clients": [
+    {
+      "id": "c1",
+      "name": "Cedarwick Lighting LLC",
+      "kind": "business",
+      "ein": "98-2614471",
+      "address": "9 Example Rd Ste 1",
+      "citystatezip": "Fennimore Cross, MD 21159",
+      "phone": "(410) 555-0142",
+      "tax_year": 2026,
+      "period": [
+        "2026-09-01",
+        "2026-09-30"
+      ],
+      "people": [
+        {
+          "first": "Soren",
+          "last": "Paget",
+          "ssn": "901-00-4418"
+        }
+      ],
+      "accounts": [
+        {
+          "id": "chk",
+          "name": "Operating Checking",
+          "kind": "bank",
+          "last4": "4418",
+          "gl": "10100",
+          "use": "business",
+          "opening": 12500000
+        },
+        {
+          "id": "bcard",
+          "name": "Trade Card",
+          "kind": "card",
+          "last4": "7721",
+          "gl": "21100",
+          "use": "business",
+          "opening": 214550
+        }
+      ],
+      "prior_year": [
+        {
+          "type": "W2",
+          "payer": "Cedarwick Lighting LLC",
+          "person": "Soren Paget"
+        }
+      ],
+      "vendors": [
+        {
+          "name": "Nettlequay Signworks LLC",
+          "tin": "982201156",
+          "tin_type": "EIN",
+          "classification": "llc",
+          "llc_code": "C",
+          "address": "9 Example Yard Unit 1",
+          "citystatezip": "Pebblefen, MD 21061",
+          "kind": "nec",
+          "amount": 2450.0
+        },
+        {
+          "name": "Loamfield Delivery Co",
+          "tin": "983310267",
+          "tin_type": "EIN",
+          "classification": "c_corp",
+          "address": "9 Example Yard Unit 2",
+          "citystatezip": "Quarryfen, MD 21204",
+          "kind": "nec",
+          "amount": 1180.75
+        },
+        {
+          "name": "Tinderbox Packaging Inc",
+          "tin": "984405378",
+          "tin_type": "EIN",
+          "classification": "c_corp",
+          "address": "9 Example Yard Unit 3",
+          "citystatezip": "Tidefen Landing, MD 21222",
+          "kind": "nec",
+          "amount": 640.0
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "name": "Mudlark Pottery Co",
+      "kind": "business",
+      "ein": "98-4172083",
+      "address": "9 Example Rd Ste 2",
+      "citystatezip": "Claywharf Mills, MD 21108",
+      "phone": "(410) 555-0177",
+      "tax_year": 2026,
+      "period": [
+        "2026-09-01",
+        "2026-09-30"
+      ],
+      "people": [
+        {
+          "first": "Ines",
+          "last": "Talcott",
+          "ssn": "912-00-7734"
+        }
+      ],
+      "accounts": [
+        {
+          "id": "chk",
+          "name": "Operating Checking",
+          "kind": "bank",
+          "last4": "7734",
+          "gl": "10100",
+          "use": "business",
+          "opening": 4822500
+        },
+        {
+          "id": "bcard",
+          "name": "Studio Card",
+          "kind": "card",
+          "last4": "3306",
+          "gl": "21100",
+          "use": "business",
+          "opening": 88720
+        }
+      ],
+      "prior_year": [
+        {
+          "type": "W2",
+          "payer": "Mudlark Pottery Co",
+          "person": "Ines Talcott"
+        }
+      ],
+      "vendors": [
+        {
+          "name": "Ashrim Clay Supply LLC",
+          "tin": "985506489",
+          "tin_type": "EIN",
+          "classification": "llc",
+          "llc_code": "P",
+          "address": "9 Example Yard Unit 1",
+          "citystatezip": "Pebblefen, MD 21061",
+          "kind": "nec",
+          "amount": 3120.4
+        },
+        {
+          "name": "Pinfold Kiln Repair",
+          "tin": "901007734",
+          "tin_type": "SSN",
+          "classification": "individual",
+          "person": "Bram Esterhazy",
+          "address": "9 Example Yard Unit 2",
+          "citystatezip": "Quarryfen, MD 21204",
+          "kind": "nec",
+          "amount": 875.0
+        },
+        {
+          "name": "Harborline Freight LLC",
+          "tin": "986617590",
+          "tin_type": "EIN",
+          "classification": "llc",
+          "llc_code": "C",
+          "address": "9 Example Yard Unit 3",
+          "citystatezip": "Tidefen Landing, MD 21222",
+          "kind": "misc",
+          "amount": 1500.0
+        }
+      ]
+    },
+    {
+      "id": "c3",
+      "name": "Brambleferry Veterinary PC",
+      "kind": "business",
+      "ein": "98-5301964",
+      "address": "9 Example Rd Ste 3",
+      "citystatezip": "Otterbridge Green, MD 21012",
+      "phone": "(410) 555-0190",
+      "tax_year": 2026,
+      "period": [
+        "2026-09-01",
+        "2026-09-30"
+      ],
+      "people": [
+        {
+          "first": "Quinlan",
+          "last": "Voss",
+          "ssn": "923-00-1560"
+        }
+      ],
+      "accounts": [
+        {
+          "id": "chk",
+          "name": "Operating Checking",
+          "kind": "bank",
+          "last4": "1560",
+          "gl": "10100",
+          "use": "business",
+          "opening": 22140000
+        },
+        {
+          "id": "bcard",
+          "name": "Clinic Card",
+          "kind": "card",
+          "last4": "9044",
+          "gl": "21100",
+          "use": "business",
+          "opening": 433010
+        }
+      ],
+      "prior_year": [
+        {
+          "type": "W2",
+          "payer": "Brambleferry Veterinary PC",
+          "person": "Quinlan Voss"
+        }
+      ],
+      "vendors": [
+        {
+          "name": "Saltcote Lab Services LLC",
+          "tin": "987728601",
+          "tin_type": "EIN",
+          "classification": "llc",
+          "llc_code": "C",
+          "address": "9 Example Yard Unit 1",
+          "citystatezip": "Pebblefen, MD 21061",
+          "kind": "nec",
+          "amount": 5640.0
+        },
+        {
+          "name": "Wattlebrook Janitorial",
+          "tin": "912008821",
+          "tin_type": "SSN",
+          "classification": "individual",
+          "person": "Odessa Coombs",
+          "address": "9 Example Yard Unit 2",
+          "citystatezip": "Quarryfen, MD 21204",
+          "kind": "nec",
+          "amount": 960.0
+        },
+        {
+          "name": "Kestrel Point Software Inc",
+          "tin": "988839712",
+          "tin_type": "EIN",
+          "classification": "c_corp",
+          "address": "9 Example Yard Unit 3",
+          "citystatezip": "Tidefen Landing, MD 21222",
+          "kind": "nec",
+          "amount": 2100.0
+        }
+      ]
+    },
+    {
+      "id": "c4",
+      "name": "Hopstair Bakery LLC",
+      "kind": "business",
+      "ein": "98-6820347",
+      "address": "9 Example Rd Ste 4",
+      "citystatezip": "Maltkiln Row, MD 21228",
+      "phone": "(410) 555-0133",
+      "tax_year": 2026,
+      "period": [
+        "2026-09-01",
+        "2026-09-30"
+      ],
+      "people": [
+        {
+          "first": "Odette",
+          "last": "Kerrigan",
+          "ssn": "934-00-8891"
+        }
+      ],
+      "accounts": [
+        {
+          "id": "chk",
+          "name": "Operating Checking",
+          "kind": "bank",
+          "last4": "8891",
+          "gl": "10100",
+          "use": "business",
+          "opening": 7640000
+        },
+        {
+          "id": "bcard",
+          "name": "Kitchen Card",
+          "kind": "card",
+          "last4": "2265",
+          "gl": "21100",
+          "use": "business",
+          "opening": 156400
+        }
+      ],
+      "prior_year": [
+        {
+          "type": "W2",
+          "payer": "Hopstair Bakery LLC",
+          "person": "Odette Kerrigan"
+        }
+      ],
+      "vendors": [
+        {
+          "name": "Flaxmill Flour Co",
+          "tin": "989940823",
+          "tin_type": "EIN",
+          "classification": "c_corp",
+          "address": "9 Example Yard Unit 1",
+          "citystatezip": "Pebblefen, MD 21061",
+          "kind": "nec",
+          "amount": 4288.2
+        },
+        {
+          "name": "Dappledown Dairy LLC",
+          "tin": "981051934",
+          "tin_type": "EIN",
+          "classification": "llc",
+          "llc_code": "P",
+          "address": "9 Example Yard Unit 2",
+          "citystatezip": "Quarryfen, MD 21204",
+          "kind": "nec",
+          "amount": 1760.5
+        },
+        {
+          "name": "Thimblewick Refrigeration Inc",
+          "tin": "982162045",
+          "tin_type": "EIN",
+          "classification": "c_corp",
+          "address": "9 Example Yard Unit 3",
+          "citystatezip": "Tidefen Landing, MD 21222",
+          "kind": "nec",
+          "amount": 900.0
+        }
+      ]
+    }
+  ]
+}

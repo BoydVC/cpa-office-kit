@@ -1,0 +1,41 @@
+{
+  "name": "Mudlark Pottery Co chart",
+  "accounts": [
+    {
+      "code": "10100",
+      "name": "Operating Checking",
+      "type": "asset",
+      "role": "bank"
+    },
+    {
+      "code": "10200",
+      "name": "Reserve Savings",
+      "type": "asset",
+      "role": "bank"
+    },
+    {
+      "code": "21100",
+      "name": "Business Card",
+      "type": "liability",
+      "role": "card"
+    },
+    {
+      "code": "40000",
+      "name": "Revenue",
+      "type": "income",
+      "role": "revenue"
+    },
+    {
+      "code": "50000",
+      "name": "Expenses",
+      "type": "expense",
+      "role": "expense"
+    },
+    {
+      "code": "39999",
+      "name": "Ask My Accountant",
+      "type": "expense",
+      "role": "ask"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "id": "c4",
+  "name": "Hopstair Bakery LLC",
+  "ein": "98-6820347",
+  "period": [
+    "2026-09-01",
+    "2026-09-30"
+  ],
+  "prior_gl": "prior_gl.csv",
+  "accounts": [
+    {
+      "id": "chk",
+      "name": "Operating Checking",
+      "kind": "bank",
+      "last4": "8891",
+      "gl": "10100",
+      "use": "business",
+      "opening": 7640000,
+      "statement_end": 7526071
+    },
+    {
+      "id": "bcard",
+      "name": "Kitchen Card",
+      "kind": "card",
+      "last4": "2265",
+      "gl": "21100",
+      "use": "business",
+      "opening": 156400,
+      "statement_end": 146833
+    }
+  ],
+  "chart": "./showcase-office/clients/c4/bank/chart.json"
+}

@@ -1,0 +1,36 @@
+{
+  "clients": [
+    {
+      "id": "c1",
+      "name": "Cedarwick Lighting LLC",
+      "kind": "business",
+      "ein": "98-2614471",
+      "address": "9 Example Rd Ste 1",
+      "citystatezip": "Fennimore Cross, MD 21159"
+    },
+    {
+      "id": "c2",
+      "name": "Mudlark Pottery Co",
+      "kind": "business",
+      "ein": "98-4172083",
+      "address": "9 Example Rd Ste 2",
+      "citystatezip": "Claywharf Mills, MD 21108"
+    },
+    {
+      "id": "c3",
+      "name": "Brambleferry Veterinary PC",
+      "kind": "business",
+      "ein": "98-5301964",
+      "address": "9 Example Rd Ste 3",
+      "citystatezip": "Otterbridge Green, MD 21012"
+    },
+    {
+      "id": "c4",
+      "name": "Hopstair Bakery LLC",
+      "kind": "business",
+      "ein": "98-6820347",
+      "address": "9 Example Rd Ste 4",
+      "citystatezip": "Maltkiln Row, MD 21228"
+    }
+  ]
+}
