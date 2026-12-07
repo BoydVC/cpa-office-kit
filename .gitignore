@@ -1,3 +1,6 @@
+# Golden-path verifier evidence (logs and screenshots)
+proofs/golden/
+
 # Runtime and local installs
 .venv/
 venv/

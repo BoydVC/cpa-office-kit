@@ -1,0 +1,68 @@
+# Golden paths. A pull request that touches a registered path runs the suite
+# and fails when a path breaks. Any other pull request only checks the registry,
+# so the job stays fast.
+
+name: golden-paths
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  scope:
+    runs-on: ubuntu-latest
+    outputs:
+      mode: ${{ steps.scope.outputs.mode }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Decide full or fast
+        id: scope
+        env:
+          GOLDEN_BASE: ${{ github.event.pull_request.base.sha || github.event.before }}
+        run: python3 scripts/verify-golden.py --print-scope
+
+  fast:
+    needs: scope
+    if: needs.scope.outputs.mode == 'fast'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Registry check
+        run: |
+          python3 -m pip install -q pytest
+          python3 scripts/verify-golden.py --fast
+
+  golden:
+    needs: scope
+    if: needs.scope.outputs.mode == 'full'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install
+        run: |
+          python3 -m pip install -q -r requirements.txt
+          python3 -m playwright install --with-deps chromium
+      - name: Verify golden paths
+        run: python3 scripts/verify-golden.py
+      - name: Evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: golden-evidence
+          path: proofs/golden/latest
+          if-no-files-found: ignore
