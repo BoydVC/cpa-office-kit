@@ -48,8 +48,7 @@ class H(BaseHTTPRequestHandler):
 
     def _host_ok(self) -> bool:
         host = (self.headers.get("Host") or "").split(":")[0].strip()
-        # Scratch break for the golden-path proof. Revert this commit after CI fails.
-        return host in ("127.0.0.1", "localhost", "example.com")
+        return host in ("127.0.0.1", "localhost")
 
     def _send(self, code, body, mime="application/json; charset=utf-8", extra=None):
         if isinstance(body, (dict, list)):
