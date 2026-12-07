@@ -1,0 +1,4 @@
+This file is not on a golden path.
+
+The golden-path workflow should run the fast registry check for this pull request
+and should not install the desk stack or run the office suite.
