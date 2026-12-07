@@ -1,0 +1,245 @@
+{
+  "version": 1,
+  "product": "CPA Office Kit",
+  "actor": "An office user on this computer",
+  "note": "JSON is valid YAML. The verifier loads this file with the standard library. Human spec: REGISTRY.md.",
+  "ci": {
+    "full_if": [
+      "cpaoffice/**",
+      "web/**",
+      "desks/**",
+      "tests/**",
+      "golden-paths/**",
+      "scripts/verify-golden.py",
+      "config/**",
+      "kit",
+      "requirements.txt",
+      "pytest.ini",
+      ".github/workflows/golden-paths.yml"
+    ]
+  },
+  "adrs": [
+    "docs/adr/0001-localhost-drafts-only.md",
+    "docs/adr/0002-one-record-three-desks.md",
+    "docs/adr/0003-person-decides-quoted-scores.md",
+    "docs/adr/0004-golden-paths-are-the-gate.md"
+  ],
+  "paths": [
+    {
+      "id": "gp-local-home",
+      "title": "Open the office on this computer",
+      "entry": "./kit serve, then open http://127.0.0.1:4456/ and press g",
+      "state": [
+        "A listening socket on 127.0.0.1 only",
+        "This kit's own pid file"
+      ],
+      "owners": [
+        "cpaoffice/server.py",
+        "cpaoffice/paths.py",
+        "cpaoffice/cli.py",
+        "web/index.html",
+        "web/app.js"
+      ],
+      "invariants": [
+        "The default bind is 127.0.0.1:4456.",
+        "A request whose Host is not 127.0.0.1 or localhost gets 403.",
+        "The home page says the work is drafts only and not Boyd-signed.",
+        "The g key opens the office view."
+      ],
+      "behavior": [
+        "tests/golden/test_gp_local_home.py::test_behavior_default_bind_is_loopback_4456",
+        "tests/golden/test_gp_local_home.py::test_behavior_foreign_host_is_refused",
+        "tests/golden/test_gp_local_home.py::test_behavior_home_page_says_drafts_only"
+      ],
+      "e2e": [
+        "tests/golden/test_gp_local_home.py::test_e2e_user_opens_the_office_and_presses_g"
+      ]
+    },
+    {
+      "id": "gp-one-client",
+      "title": "Enter a client once",
+      "entry": "./kit new-client, or POST /api/clients",
+      "state": [
+        "clients.json",
+        "clients/<id>/client.json",
+        "clients/<id>/bank/client.json",
+        "clients/<id>/1099/client.json",
+        "tax-clients.json",
+        "tax/inbox, 1099/inbox, and bank/inbox"
+      ],
+      "owners": [
+        "cpaoffice/office.py",
+        "cpaoffice/cli.py",
+        "cpaoffice/server.py",
+        "web/app.js"
+      ],
+      "invariants": [
+        "One save writes the three desk views and the shared list.",
+        "An SSN must be in the 9XX range. An EIN must start with 98-.",
+        "Names on the do-not-use list are refused.",
+        "The tax roster stores the last four digits of an SSN, not the full number."
+      ],
+      "behavior": [
+        "tests/golden/test_gp_one_client.py::test_behavior_one_record_writes_three_desk_views",
+        "tests/golden/test_gp_one_client.py::test_behavior_real_ssn_ein_and_banned_names_are_refused",
+        "tests/golden/test_gp_one_client.py::test_behavior_roster_keeps_only_the_last_four"
+      ],
+      "e2e": [
+        "tests/golden/test_gp_one_client.py::test_e2e_user_adds_a_client_and_sees_it_on_the_list"
+      ]
+    },
+    {
+      "id": "gp-sort-pile",
+      "title": "Sort the front-desk pile by reading each file",
+      "entry": "./kit demo, then Space on the tour until the client is saved",
+      "state": [
+        "front-desk/ emptied into the walk-in client's tax, 1099, and bank folders",
+        "The three desk client files for that client"
+      ],
+      "owners": [
+        "cpaoffice/showcase.py",
+        "web/tour.js"
+      ],
+      "invariants": [
+        "The desk is chosen from the file's contents, not from a misleading name.",
+        "Reset refuses a folder this kit did not make.",
+        "The owner SSN shown after save is masked to the last four."
+      ],
+      "behavior": [
+        "tests/golden/test_gp_sort_pile.py::test_behavior_sniff_reads_contents_not_the_file_name",
+        "tests/golden/test_gp_sort_pile.py::test_behavior_reset_refuses_a_folder_the_kit_did_not_make",
+        "tests/golden/test_gp_sort_pile.py::test_behavior_walkin_owner_ssn_is_masked"
+      ],
+      "e2e": [
+        "tests/golden/test_gp_sort_pile.py::test_e2e_user_saves_the_walkin_and_the_pile_is_sorted"
+      ]
+    },
+    {
+      "id": "gp-run-desks",
+      "title": "Run the desks on this computer",
+      "entry": "The client page button Run Bank Rec, or POST /api/run",
+      "state": [
+        "clients/<id>/packets/bank from the Bank Rec launcher",
+        "1099 invocations carry DESK_LABELS=rules",
+        "Bank invocations carry BANKREC_MODEL=0 and BANKREC_RUNS inside the office"
+      ],
+      "owners": [
+        "cpaoffice/adapters.py",
+        "cpaoffice/receipt_lane.py",
+        "cpaoffice/server.py",
+        "web/app.js"
+      ],
+      "invariants": [
+        "1099 Desk is called rules-only. The kit does not serve or stop it.",
+        "Bank Rec Desk runs with no model, and its runs stay in the office folder. The kit does not serve or stop it.",
+        "A missing Receipt Desk is reported as a failed row. It does not abort the other desks and it does not write that desk's pid file.",
+        "The Run Bank Rec button drives the real Bank Rec launcher and leaves a packet."
+      ],
+      "behavior": [
+        "tests/golden/test_gp_run_desks.py::test_behavior_1099_stays_rules_only_and_does_not_serve",
+        "tests/golden/test_gp_run_desks.py::test_behavior_bank_runs_in_the_office_with_no_model_and_does_not_serve",
+        "tests/golden/test_gp_run_desks.py::test_behavior_missing_receipt_desk_is_a_reported_failure"
+      ],
+      "e2e": [
+        "tests/golden/test_gp_run_desks.py::test_e2e_user_runs_bank_rec_from_the_client_page"
+      ]
+    },
+    {
+      "id": "gp-review",
+      "title": "Mark a held item looked-at",
+      "entry": "The review queue, key x, or POST /api/showcase/check",
+      "state": [
+        "showcase.json checked list",
+        "The desk export bytes, unchanged"
+      ],
+      "owners": [
+        "cpaoffice/showcase.py",
+        "web/tour.js"
+      ],
+      "invariants": [
+        "Looked-at is a note in this kit's showcase file.",
+        "The desk's state and draft bytes are the same after the note."
+      ],
+      "behavior": [
+        "tests/golden/test_gp_review.py::test_behavior_looked_at_does_not_change_the_desk_draft"
+      ],
+      "e2e": [
+        "tests/golden/test_gp_review.py::test_e2e_user_presses_x_on_the_review_queue"
+      ]
+    },
+    {
+      "id": "gp-packet",
+      "title": "Build the combined draft packet",
+      "entry": "The packet page button, or ./kit packet, or POST /api/packet",
+      "state": [
+        "packets/combined with COVER.pdf, PACKET.xlsx, INDEX.md, and packet.json"
+      ],
+      "owners": [
+        "cpaoffice/packet.py",
+        "cpaoffice/server.py",
+        "web/app.js"
+      ],
+      "invariants": [
+        "The packet says it is not Boyd-signed and that nothing is filed or sent.",
+        "Each desk's drafts are copied under their own folder. The cover does not rewrite them."
+      ],
+      "behavior": [
+        "tests/golden/test_gp_packet.py::test_behavior_packet_is_a_draft_with_a_cover"
+      ],
+      "e2e": [
+        "tests/golden/test_gp_packet.py::test_e2e_user_builds_the_packet_from_the_packet_page"
+      ]
+    },
+    {
+      "id": "gp-results",
+      "title": "Read the quoted scores, misses included",
+      "entry": "Press r, or ./kit results, or GET /api/results",
+      "state": [
+        "None. config/results.json is quoted, not rewritten."
+      ],
+      "owners": [
+        "cpaoffice/results.py",
+        "config/results.json",
+        "web/app.js"
+      ],
+      "invariants": [
+        "The page quotes each desk's official scores, including misses.",
+        "The kit does not rescore those passes.",
+        "1099 Desk's quoted default mode is rules-only."
+      ],
+      "behavior": [
+        "tests/golden/test_gp_results.py::test_behavior_scores_quote_misses_and_are_not_rescored"
+      ],
+      "e2e": [
+        "tests/golden/test_gp_results.py::test_e2e_user_opens_results_with_r"
+      ]
+    },
+    {
+      "id": "gp-nothing-leaves",
+      "title": "Stop only this kit",
+      "entry": "./kit stop, and the tour's Nothing leaves step",
+      "state": [
+        "This kit's pid file removed",
+        "Sibling desk pid files untouched"
+      ],
+      "owners": [
+        "cpaoffice/cli.py",
+        "cpaoffice/security.py",
+        "cpaoffice/server.py",
+        "web/tour.js"
+      ],
+      "invariants": [
+        "Stop signals only a live process whose cwd is this kit and whose command is this kit.",
+        "The live socket table is loopback, with no outside connection.",
+        "A foreign Host still gets 403 on that same server."
+      ],
+      "behavior": [
+        "tests/golden/test_gp_nothing_leaves.py::test_behavior_stop_ignores_a_foreign_pid",
+        "tests/golden/test_gp_nothing_leaves.py::test_behavior_security_snapshot_is_loopback_only"
+      ],
+      "e2e": [
+        "tests/golden/test_gp_nothing_leaves.py::test_e2e_user_sees_the_live_sockets_and_stops_only_this_kit"
+      ]
+    }
+  ]
+}
